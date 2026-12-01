@@ -1,7 +1,6 @@
-import base64
 import requests
 from dataclasses import dataclass
-from ..config.config import cfg
+from .config import auth_header, ngrok_baseurl
 from typing import List, Dict
 
 
@@ -75,17 +74,10 @@ class OllamaModel:
 
 
 def list_models() -> List[OllamaModel]:
-    url = f"{cfg.base_url}/api/tags"
-    credentials = base64.b64encode(
-        f"{cfg.username}:{cfg.password}".encode()
-    ).decode()
+    url = f"{ngrok_baseurl.rstrip('/')}/api/tags"
 
-    headers = {"Authorization": f"Basic {credentials}"}
-    response = requests.get(url, headers=headers)
-    status_code = response.status_code
+    response = requests.get(url, headers=auth_header)
     response.raise_for_status()
-
-    print(f"Status code: {status_code}")
 
     models = response.json()["models"]
     return [OllamaModel.from_json(m) for m in models]

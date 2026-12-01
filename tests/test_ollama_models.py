@@ -1,6 +1,6 @@
 import pytest 
 from unittest.mock import Mock
-from src.ollama.models import *
+from src.evaluation.models import *
 
 
 MODEL_DETAILS_JSON = {
