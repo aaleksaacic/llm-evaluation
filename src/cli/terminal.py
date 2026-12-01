@@ -1,6 +1,7 @@
 import questionary
 from typing import List, Dict
 from ..evaluation.models import OllamaModel
+from ..evaluation.evaluation import run_evaluation
 
 
 STYLE = questionary.Style([
@@ -57,7 +58,6 @@ class TerminalUI:
 
         limit = questionary.text(
             "Broj evalucionih primjera (limit):",
-            #default="20"
             default="5",
             validate=lambda v: (
                 v.isdigit() and int(v) > 0
@@ -67,7 +67,6 @@ class TerminalUI:
 
         if not limit:
             return None 
-
 
         return {
             "num_fewshot": int(fewshot),
@@ -114,5 +113,5 @@ class TerminalUI:
             return 
 
         print("\nPokretanje evaluacije...\n")
-        # CALL EVALUATION
+        run_evaluation(model, benchmark, parameters["num_fewshot"], parameters["limit"])
         print("\nEvaluacija završena.")
