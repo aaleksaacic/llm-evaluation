@@ -1,0 +1,28 @@
+{
+    "model": {
+        "name": "qwen3.5:9b",
+        "model": "qwen3.5:9b",
+        "modified_at": "2026-05-25T10:38:06.601662158+02:00",
+        "size": 6594474711,
+        "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+        "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen35",
+            "families": [
+                "qwen35"
+            ],
+            "parameter_size": "9.7B",
+            "quantization_level": "Q4_K_M"
+        }
+    },
+    "benchmark": "drop",
+    "num_fewshot": 5,
+    "samples": 30,
+    "runtime": 331.41711850001593,
+    "time_per_sample": 11.047237283333864,
+    "em": 0.0,
+    "em_stderr": 0.0,
+    "f1": 0.0,
+    "f1_stderr": 0.0
+}
