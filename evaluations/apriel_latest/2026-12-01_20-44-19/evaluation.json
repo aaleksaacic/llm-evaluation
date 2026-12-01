@@ -1,0 +1,28 @@
+{
+    "model": {
+        "name": "apriel:latest",
+        "model": "apriel:latest",
+        "modified_at": "2026-04-01T15:53:09.010118152+02:00",
+        "size": 8785479114,
+        "digest": "5954a0e504100c845ea0dbe2939612782e8025357c6735454290512331066aea",
+        "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "llama",
+            "families": [
+                "llama"
+            ],
+            "parameter_size": "14.4B",
+            "quantization_level": "Q4_K_M"
+        }
+    },
+    "benchmark": "drop",
+    "num_fewshot": 5,
+    "samples": 30,
+    "runtime": 423.7575170999917,
+    "time_per_sample": 14.125250569999723,
+    "em": 0.0,
+    "em_stderr": 0.0,
+    "f1": 0.0033333333333333335,
+    "f1_stderr": 0.003333333333333334
+}
