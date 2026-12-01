@@ -1,0 +1,28 @@
+{
+    "model": {
+        "name": "glm-4.7-flash:latest",
+        "model": "glm-4.7-flash:latest",
+        "modified_at": "2026-11-18T10:04:20.152830603+01:00",
+        "size": 19019270897,
+        "digest": "4475827791a269b02c8ec49b1c3bc1abb5846bacf3fae015b75d33986322d8f6",
+        "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "glm4moelite",
+            "families": [
+                "glm4moelite"
+            ],
+            "parameter_size": "29.9B",
+            "quantization_level": "Q4_K_M"
+        }
+    },
+    "benchmark": "drop",
+    "num_fewshot": 5,
+    "samples": 30,
+    "runtime": 199.312519900006,
+    "time_per_sample": 6.643750663333534,
+    "em": 0.0,
+    "em_stderr": 0.0,
+    "f1": 0.0,
+    "f1_stderr": 0.0
+}
