@@ -1,0 +1,26 @@
+{
+    "model": {
+        "name": "apriel:latest",
+        "model": "apriel:latest",
+        "modified_at": "2026-04-01T15:53:09.010118152+02:00",
+        "size": 8785479114,
+        "digest": "5954a0e504100c845ea0dbe2939612782e8025357c6735454290512331066aea",
+        "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "llama",
+            "families": [
+                "llama"
+            ],
+            "parameter_size": "14.4B",
+            "quantization_level": "Q4_K_M"
+        }
+    },
+    "benchmark": "triviaqa",
+    "num_fewshot": 5,
+    "samples": 30,
+    "runtime": 120.40107659998466,
+    "time_per_sample": 4.013369219999489,
+    "exact_match,remove_whitespace": 0.3333333333333333,
+    "exact_match_stderr,remove_whitespace": 0.08753762190648169
+}
