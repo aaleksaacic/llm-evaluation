@@ -19,7 +19,7 @@ class EvaluationParser(ABC):
 
 
     @abstractmethod
-    def parse_samples(samples: Dict) -> Dict:
+    def parse_samples(self, samples: Dict) -> Dict:
         pass
 
 
@@ -202,13 +202,18 @@ class EvaluationParserTriviaqa(EvaluationParser):
 
 
 def _get_parser(benchmark: str) -> EvaluationParser:
-    if benchmark == "gsm8k":
-        return EvaluationParserGSM8K()
-    if benchmark == "drop":
-        return EvaluationParserDrop()
-    if benchmark == "triviaqa":
-        return EvaluationParserTriviaqa()
-    raise ValueError(f"Unsupported benchmark: {benchmark}")
+    benchmark = benchmark.lower()
+    parsers = {
+        "gsm8k": EvaluationParserGSM8K,
+        "drop": EvaluationParserDrop,
+        "triviaqa": EvaluationParserTriviaqa
+    }
+    parser = parsers.get(benchmark)
+
+    if parser is None:
+        raise ValueError(f"Unsupported benchmark: {benchmark}")
+
+    return parser()
 
 
 def _evaluate(model: OllamaModel, benchmark: str, num_fewshot: int=0, limit: int=5) -> Dict:
