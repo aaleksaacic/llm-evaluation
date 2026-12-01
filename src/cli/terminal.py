@@ -1,6 +1,6 @@
 import questionary
 from typing import List, Dict
-from ..ollama.models import OllamaModel
+from ..evaluation.models import OllamaModel
 
 
 STYLE = questionary.Style([
