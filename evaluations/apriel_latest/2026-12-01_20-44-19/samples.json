@@ -1,0 +1,408 @@
+{
+    "samples": [
+        {
+            "doc_id": 0,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "Who scored the first touchdown of the game?",
+            "answers": [
+                "Chaz Schilens",
+                "JaMarcus Russell"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions interleaved with some irrelevant text and also \"number,date,spans,worker_id,hit_id\" strings that seem like placeholders for a dataset format",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions interleaved with some irrelevant text and also \"number,date,spans,worker_id,hit_id\" strings that seem like placeholders for a dataset format",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 1,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many field goals did Kris Brown kick?",
+            "answers": [
+                "3",
+                "2"
+            ],
+            "response": "number,date,spans,worker_id,hit_idThe Steelers stayed home and played against the Browns",
+            "filtered_response": "number,date,spans,worker_id,hit_idThe Steelers stayed home and played against the Browns",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 2,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "Which team won the game?",
+            "answers": [
+                "Raiders",
+                "the Raiders"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions interleaved with some data that seems unrelated (like \"number,date,spans,worker_id,hit_id\" placeholders)",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions interleaved with some data that seems unrelated (like \"number,date,spans,worker_id,hit_id\" placeholders)",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 3,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many field goals did both teams kick in the first half?",
+            "answers": [
+                "2"
+            ],
+            "response": "number,field_goals,spans,worker_id,hit_idThe Browns stayed home in Week 16 for a match with the Oakland Raiders, trying to extend their 2-game winning streak",
+            "filtered_response": "number,field_goals,spans,worker_id,hit_idThe Browns stayed home in Week 16 for a match with the Oakland Raiders, trying to extend their 2-game winning streak",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.1
+        },
+        {
+            "doc_id": 4,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many more yards was Kris Browns's first field goal over his second?",
+            "answers": [
+                "29",
+                "20"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple queries with different contexts and we need to answer each question in format \"number,date,spans,worker_id,hit_id\"",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple queries with different contexts and we need to answer each question in format \"number,date,spans,worker_id,hit_id\"",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 5,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "Who threw the longest pass?",
+            "answers": [
+                "Russell",
+                "JaMarcus Russell",
+                "29"
+            ],
+            "response": "number,date,spans,worker_id,hit_idThe user asks: \"Petrova was ranked world No",
+            "filtered_response": "number,date,spans,worker_id,hit_idThe user asks: \"Petrova was ranked world No",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 6,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards was the longest touchdown of the game?",
+            "answers": [
+                "80-yard",
+                "80-yard punt return",
+                "80"
+            ],
+            "response": "number,last_modified,date,span_id,worker_idThe Patriots were victorious over the Steelers at Gillette Stadium on Sunday night in Week 13",
+            "filtered_response": "number,last_modified,date,span_id,worker_idThe Patriots were victorious over the Steelers at Gillette Stadium on Sunday night in Week 13",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 7,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many field goals did Sebastian Janikowski and Kris Brown both score each?",
+            "answers": [
+                "2",
+                "5"
+            ],
+            "response": "number,date,spans,worker_id,hit_idThe user asks: \"How many years after the Mongol army's withdrawal in Myinsaing did the Mongols withdraw entirely from Upper Burma?\" The context says:\n\n- The Mongol invasion force reached Myinsaing on 25 January 1301 but could not break through",
+            "filtered_response": "number,date,spans,worker_id,hit_idThe user asks: \"How many years after the Mongol army's withdrawal in Myinsaing did the Mongols withdraw entirely from Upper Burma?\" The context says:\n\n- The Mongol invasion force reached Myinsaing on 25 January 1301 but could not break through",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 8,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards difference is there between Sebastian Janikowski's longest field goal and his shortest field goal?",
+            "answers": [
+                "3"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions in one prompt",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions in one prompt",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 9,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards difference is there between Kris Brown's longest and shortest field goals?",
+            "answers": [
+                "29"
+            ],
+            "response": "number,date,spans,worker_id,hit_idThe first time that the word \"computer\" was used in an English dictionary (the Oxford English Dictionary) was 1926",
+            "filtered_response": "number,date,spans,worker_id,hit_idThe first time that the word \"computer\" was used in an English dictionary (the Oxford English Dictionary) was 1926",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 10,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards longer was the 80-yard punt than the touchdown pass from Russell to Johnnie Lee Higgins?",
+            "answers": [
+                "51"
+            ],
+            "response": "number,date,spans,worker_id,hit_idThe average household size in the United States is about 2",
+            "filtered_response": "number,date,spans,worker_id,hit_idThe average household size in the United States is about 2",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 11,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many touchdowns were scored in the game?",
+            "answers": [
+                "4"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions interleaved with some context paragraphs and then at the end we need to answer each question",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions interleaved with some context paragraphs and then at the end we need to answer each question",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 12,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many of the touchdowns were passing touchdowns?",
+            "answers": [
+                "2"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions:\n\n1",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions:\n\n1",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 13,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards was the longest passing touchdown?",
+            "answers": [
+                "29"
+            ],
+            "response": "number,date,spans,worker_id,hit_idHoping to rebound from their loss at home against the Steelers, the Browns went on the road for a Week 16 matchup with the New York Giants",
+            "filtered_response": "number,date,spans,worker_id,hit_idHoping to rebound from their loss at home against the Steelers, the Browns went on the road for a Week 16 matchup with the New York Giants",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 14,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards longer was the longest passing touchdown than the shortest?",
+            "answers": [
+                "9"
+            ],
+            "response": "number,date,spans,worker_id,hit_idThe U",
+            "filtered_response": "number,date,spans,worker_id,hit_idThe U",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 15,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many field goals were scored in the game?",
+            "answers": [
+                "5"
+            ],
+            "response": "number,date,spans,worker_id,hit_idThe Rams traveled to Glendale, Arizona for their first game in the new Cardinals Stadium",
+            "filtered_response": "number,date,spans,worker_id,hit_idThe Rams traveled to Glendale, Arizona for their first game in the new Cardinals Stadium",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 16,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards was the longest field goal in the game?",
+            "answers": [
+                "53"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions interleaved with some irrelevant text and also some \"number,date,spans,worker_id,hit_id\" placeholders that seem to be part of a dataset format but not relevant for answering",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions interleaved with some irrelevant text and also some \"number,date,spans,worker_id,hit_id\" placeholders that seem to be part of a dataset format but not relevant for answering",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 17,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards was the shortest field goal in the game?",
+            "answers": [
+                "24"
+            ],
+            "response": "number,date,spans,worker\n\nWe have multiple queries interleaved with data that seems unrelated",
+            "filtered_response": "number,date,spans,worker\n\nWe have multiple queries interleaved with data that seems unrelated",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 18,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards longer was the longest field goal than the shortest?",
+            "answers": [
+                "29"
+            ],
+            "response": "number,date,spans,worker_id,hit_idThe battle began around 9:00 a",
+            "filtered_response": "number,date,spans,worker_id,hit_idThe battle began around 9:00 a",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 19,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "Which Bengals receiver scored two touchdowns?",
+            "answers": [
+                "T. J. Houshmandzadeh",
+                "Houshmandzadeh"
+            ],
+            "response": "number,date,spans,worker_id,hit_idThe user asks: \"What are the top two longest field goals made?\" The context is about an NFL game between San Francisco 49ers and Baltimore Ravens on Thanksgiving (Week 12)",
+            "filtered_response": "number,date,spans,worker_id,hit_idThe user asks: \"What are the top two longest field goals made?\" The context is about an NFL game between San Francisco 49ers and Baltimore Ravens on Thanksgiving (Week 12)",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 20,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "Who caught the last touchdown of the game?",
+            "answers": [
+                "WR Patrick Crayton",
+                "Patrick Crayton"
+            ],
+            "response": "number,date,spans,work\n\nWe have multiple questions in one prompt",
+            "filtered_response": "number,date,spans,work\n\nWe have multiple questions in one prompt",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 21,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many field goals did Shayne Graham kick in the first half?",
+            "answers": [
+                "2",
+                "3"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions interleaved with some data that seems irrelevant (like \"number,date,spans,worker_id,hit_id\")",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions interleaved with some data that seems irrelevant (like \"number,date,spans,worker_id,hit_id\")",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 22,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "Which player had the longest rushing TD?",
+            "answers": [
+                "Felix Jones",
+                "Terrell Owens"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions in one prompt",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions in one prompt",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 23,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "What was the longest TD pass of the game?",
+            "answers": [
+                "57-yard",
+                "57"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions in one prompt",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions in one prompt",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 24,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many second quarter field goals did the Bengals get?",
+            "answers": [
+                "2"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions in one prompt",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions in one prompt",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 25,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "Which team scored the final TD of the game?",
+            "answers": [
+                "Dallas"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions in one prompt",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe have multiple questions in one prompt",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 26,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many touchdowns did T.J. Houshmandzadeh have?",
+            "answers": [
+                "2"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe need to answer multiple questions based on the given text snippets",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe need to answer multiple questions based on the given text snippets",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 27,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many touchdowns did Jones have?",
+            "answers": [
+                "1"
+            ],
+            "response": "number,date,spans,worker_id,hit_id\n\nWe need to answer multiple questions based on the given text blocks",
+            "filtered_response": "number,date,spans,worker_id,hit_id\n\nWe need to answer multiple questions based on the given text blocks",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 28,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many passed did Houshmandzadeh catch?",
+            "answers": [
+                "2"
+            ],
+            "response": "number,date,spans,worker|--|---|---|---|---The user asks: \"Which age group is larger: 25 to 44 or 45 to 64?\" The context includes a paragraph about Denver demographics",
+            "filtered_response": "number,date,spans,worker|--|---|---|---|---The user asks: \"Which age group is larger: 25 to 44 or 45 to 64?\" The context includes a paragraph about Denver demographics",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        },
+        {
+            "doc_id": 29,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many touchdowns did Crayton have?",
+            "answers": [
+                "1"
+            ],
+            "response": "number,date,spans,worker_id,hit_idThe Rams' sixth game was an Interconference duel against the San Diego Chargers inside their dome",
+            "filtered_response": "number,date,spans,worker_id,hit_idThe Rams' sixth game was an Interconference duel against the San Diego Chargers inside their dome",
+            "filter": "none",
+            "em": 0,
+            "f1": 0
+        }
+    ]
+}
