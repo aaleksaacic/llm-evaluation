@@ -33,6 +33,11 @@ def test_details_from_json():
     assert details.quantization_level == "Q4_K_M"
 
 
+def test_model_details_to_json():
+    model_details = ModelDetails.from_json(MODEL_DETAILS_JSON)
+    assert model_details.to_json() == MODEL_DETAILS_JSON
+
+
 def test_details_from_json_missing_field():
     invalid_data = MODEL_DETAILS_JSON.copy()
     del invalid_data["family"]
@@ -52,6 +57,11 @@ def test_model_from_json():
     assert isinstance(model.details, ModelDetails)
 
 
+def test_model_to_json():
+    model = OllamaModel.from_json(MODEL_JSON)
+    assert model.to_json() == MODEL_JSON
+
+
 def test_model_from_json_missing_field():
     invalid_data = MODEL_JSON.copy()
     del invalid_data["name"]
@@ -66,7 +76,7 @@ def test_list_models(monkeypatch: pytest.MonkeyPatch):
     mock_response.raise_for_status.return_value = None
 
     monkeypatch.setattr(
-        "src.ollama.models.requests.get",
+        "src.evaluation.models.requests.get",
         Mock(return_value=mock_response)
     )
     models = list_models()
@@ -82,7 +92,7 @@ def test_list_models_empty(monkeypatch: pytest.MonkeyPatch):
     mock_response.raise_for_status.return_value = None
 
     monkeypatch.setattr(
-        "src.ollama.models.requests.get",
+        "src.evaluation.models.requests.get",
         Mock(return_value=mock_response)
     )
     models = list_models()
@@ -97,7 +107,7 @@ def test_list_models_unauthorized(monkeypatch: pytest.MonkeyPatch):
     )
 
     monkeypatch.setattr(
-        "src.ollama.models.requests.get",
+        "src.evaluation.models.requests.get",
         Mock(return_value=mock_response)
     )
 

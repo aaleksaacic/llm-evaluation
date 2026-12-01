@@ -26,6 +26,17 @@ class ModelDetails:
         )
 
 
+    def to_json(self) -> Dict:
+        return {
+            "parent_model"      : self.parent_model,
+            "format"            : self.format,
+            "family"            : self.family,
+            "families"          : self.families,
+            "parameter_size"    : self.parameter_size,
+            "quantization_level": self.quantization_level
+        }
+
+
     def __str__(self) -> str:
         return (
             f"Parent model:       {self.parent_model}\n" 
@@ -57,6 +68,17 @@ class OllamaModel:
             digest=json["digest"],
             details=ModelDetails.from_json(json["details"])
         ) 
+
+
+    def to_json(self) -> Dict:
+        return {
+            "name"       : self.name,
+            "model"      : self.model,
+            "modified_at": self.modified_at,
+            "size"       : self.size,
+            "digest"     : self.digest,
+            "details"    : self.details.to_json()
+        }
 
 
     def __str__(self) -> str:
