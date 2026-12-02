@@ -1,0 +1,13 @@
+Model,Benchmark,Fewshot,Samples,Runtime,Time Per Sample,Accuracy,Stderr,F1,Empty Responses,ExactMatch
+apriel:latest,gsm8k,5,30,194.84,6.49,0.67,0.09,,0,34
+apriel:latest,drop,5,30,423.76,14.13,0.0,0.0,0.0,0,0
+apriel:latest,triviaqa,5,30,120.4,4.01,0.33,0.09,,0,10
+glm-4.7-flash:latest,gsm8k,5,30,1380.08,46.0,0.87,0.06,,4,52
+glm-4.7-flash:latest,drop,5,30,199.31,6.64,0.0,0.0,0.0,30,0
+glm-4.7-flash:latest,triviaqa,5,30,147.91,4.93,0.0,0.0,,30,0
+llama3:latest,gsm8k,5,30,318.13,10.6,0.73,0.08,,0,34
+llama3:latest,drop,5,30,297.32,9.91,0.0,0.0,0.15,0,0
+llama3:latest,triviaqa,5,30,119.52,3.98,0.6,0.09,,0,18
+qwen3.5:9b,gsm8k,5,30,857.4,28.58,0.3,0.09,,42,18
+qwen3.5:9b,drop,5,30,331.42,11.05,0.0,0.0,0.0,30,0
+qwen3.5:9b,triviaqa,5,30,136.55,4.55,0.0,0.0,,30,0
