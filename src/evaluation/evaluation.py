@@ -23,7 +23,8 @@ class EvaluationParser(ABC):
 
     @abstractmethod
     def parse(self, model: OllamaModel, raw_result: Dict, runtime: float) -> Tuple[Dict, Dict]:
-        pass 
+        pass
+
 
 
 class EvaluationParserDrop(EvaluationParser):
@@ -58,20 +59,31 @@ class EvaluationParserDrop(EvaluationParser):
                 "filter": sample.get("filter", ""),
                 "em": sample.get("em", 0.0),
                 "f1": sample.get("f1", 0.0),
+                "doc_hash": sample.get("doc_hash", ""),
+                "prompt_hash": sample.get("prompt_hash", ""),
+                "target_hash": sample.get("target_hash", ""),
             })
 
         return {"samples": output}
 
     def parse(self, model: OllamaModel, raw_result: Dict, runtime: float) -> Tuple[Dict, Dict]:
         results = raw_result["results"][self.benchmark]
-        num_samples = results.get("sample_len", 0)
 
         configs = raw_result.get("configs", {}).get(self.benchmark, {})
+        sample_counts = raw_result.get("n-samples", {}).get(self.benchmark, {})
+
+        num_samples = results.get("sample_len", 0)
+
+        original_samples = sample_counts.get("original", 0)
+        effective_samples = sample_counts.get("effective", num_samples)
 
         evaluation = {
             "model": model.to_json(),
             "benchmark": self.benchmark,
+            "benchmark_version": raw_result.get("versions", {}).get(self.benchmark),
             "num_fewshot": configs.get("num_fewshot", 0),
+            "original_samples": original_samples,
+            "effective_samples": effective_samples,
             "samples": num_samples,
             "runtime": runtime,
             "time_per_sample": runtime / num_samples if num_samples else 0,
@@ -80,7 +92,8 @@ class EvaluationParserDrop(EvaluationParser):
             "f1": results.get("f1,none", 0),
             "f1_stderr": results.get("f1_stderr,none", 0),
         }
-        parsed_samples = self.parse_samples(raw_result["samples"])
+
+        parsed_samples = self.parse_samples(raw_result.get("samples", {}))
 
         return evaluation, parsed_samples
 
