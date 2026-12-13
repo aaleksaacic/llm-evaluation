@@ -17,12 +17,15 @@
         }
     },
     "benchmark": "drop",
+    "benchmark_version": 3.0,
     "num_fewshot": 5,
-    "samples": 30,
-    "runtime": 297.31505970002036,
-    "time_per_sample": 9.910501990000679,
-    "em": 0.0,
-    "em_stderr": 0.0,
-    "f1": 0.1456666666666667,
-    "f1_stderr": 0.03180646696815239
+    "original_samples": 9536,
+    "effective_samples": 50,
+    "samples": 50,
+    "runtime": 115.08135930000003,
+    "time_per_sample": 2.3016271860000006,
+    "em": 0.02,
+    "em_stderr": 0.02,
+    "f1": 0.14340000000000003,
+    "f1_stderr": 0.029715123614559833
 }
