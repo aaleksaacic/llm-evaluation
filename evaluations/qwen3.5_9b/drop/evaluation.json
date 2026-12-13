@@ -16,11 +16,16 @@
             "quantization_level": "Q4_K_M"
         }
     },
-    "benchmark": "gsm8k",
+    "benchmark": "drop",
+    "benchmark_version": 3.0,
     "num_fewshot": 5,
-    "samples": 30,
-    "runtime": 857.4025047000032,
-    "time_per_sample": 28.580083490000106,
-    "exact_match,flexible-extract": 0.3,
-    "exact_match_stderr,flexible-extract": 0.0850962943396763
+    "original_samples": 9536,
+    "effective_samples": 50,
+    "samples": 50,
+    "runtime": 73.48169899999994,
+    "time_per_sample": 1.4696339799999987,
+    "em": 0.0,
+    "em_stderr": 0.0,
+    "f1": 0.0,
+    "f1_stderr": 0.0
 }

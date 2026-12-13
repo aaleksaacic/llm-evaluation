@@ -9,7 +9,7 @@ from pathlib import Path
 from datetime import datetime
 
 
-BENCHMARKS = ["gsm8k", "drop", "triviaqa"]
+BENCHMARKS = ["drop", "triviaqa"]
 
 
 class EvaluationParser(ABC):
@@ -17,76 +17,19 @@ class EvaluationParser(ABC):
         super().__init__()
         self.benchmark = benchmark
 
-
     @abstractmethod
     def parse_samples(self, samples: Dict) -> Dict:
         pass
 
-
     @abstractmethod
     def parse(self, model: OllamaModel, raw_result: Dict, runtime: float) -> Tuple[Dict, Dict]:
-        pass 
+        pass
 
-
-class EvaluationParserGSM8K(EvaluationParser):
-    def __init__(self, benchmark="gsm8k"):
-        super().__init__(benchmark)
-
-
-    def parse_samples(self, samples: Dict) -> Dict:
-        samples = samples.get(self.benchmark, [])
-        output = []
-
-        for sample in samples:
-            doc = sample.get("doc", {})
-
-            responses = sample.get("resps", [])
-            response = ""
-            if responses and responses[0]:
-                first = responses[0]
-                response = first[0] if isinstance(first, list) else first
-
-            filtered_responses = sample.get("filtered_resps", [])
-            filtered_response = filtered_responses[0] if filtered_responses else ""
-
-            output.append({
-                "doc_id": sample.get("doc_id", -1),
-                "question": doc.get("question", ""),
-                "answer": doc.get("answer", ""),
-                "target": sample.get("target", ""),
-                "response": response,
-                "filtered_response": filtered_response,
-                "filter": sample.get("filter", ""),
-                "exact_match": sample.get("exact_match", 0.0),
-            })
-
-        return {"samples": output}
-
-
-    def parse(self, model: OllamaModel, raw_result: Dict, runtime: float) -> Tuple[Dict, Dict]:
-        results = raw_result["results"][self.benchmark]
-        num_samples = results.get("sample_len", 0)
-        configs = raw_result.get("configs", {}).get(self.benchmark, {})
-
-        evaluation = {
-            "model": model.to_json(),
-            "benchmark": self.benchmark,
-            "num_fewshot": configs.get("num_fewshot", 0),
-            "samples": num_samples,
-            "runtime": runtime,
-            "time_per_sample": runtime / num_samples if num_samples else 0,
-            "exact_match,flexible-extract": results.get("exact_match,flexible-extract", 0),
-            "exact_match_stderr,flexible-extract": results.get("exact_match_stderr,flexible-extract", 0),
-        }
-        parsed_samples = self.parse_samples(raw_result["samples"])
-
-        return evaluation, parsed_samples
 
 
 class EvaluationParserDrop(EvaluationParser):
     def __init__(self, benchmark="drop"):
         super().__init__(benchmark)
-
 
     def parse_samples(self, samples: Dict) -> Dict:
         samples = samples.get(self.benchmark, [])
@@ -116,21 +59,31 @@ class EvaluationParserDrop(EvaluationParser):
                 "filter": sample.get("filter", ""),
                 "em": sample.get("em", 0.0),
                 "f1": sample.get("f1", 0.0),
+                "doc_hash": sample.get("doc_hash", ""),
+                "prompt_hash": sample.get("prompt_hash", ""),
+                "target_hash": sample.get("target_hash", ""),
             })
 
         return {"samples": output}
 
-
     def parse(self, model: OllamaModel, raw_result: Dict, runtime: float) -> Tuple[Dict, Dict]:
         results = raw_result["results"][self.benchmark]
-        num_samples = results.get("sample_len", 0)
 
         configs = raw_result.get("configs", {}).get(self.benchmark, {})
+        sample_counts = raw_result.get("n-samples", {}).get(self.benchmark, {})
+
+        num_samples = results.get("sample_len", 0)
+
+        original_samples = sample_counts.get("original", 0)
+        effective_samples = sample_counts.get("effective", num_samples)
 
         evaluation = {
             "model": model.to_json(),
             "benchmark": self.benchmark,
+            "benchmark_version": raw_result.get("versions", {}).get(self.benchmark),
             "num_fewshot": configs.get("num_fewshot", 0),
+            "original_samples": original_samples,
+            "effective_samples": effective_samples,
             "samples": num_samples,
             "runtime": runtime,
             "time_per_sample": runtime / num_samples if num_samples else 0,
@@ -139,7 +92,8 @@ class EvaluationParserDrop(EvaluationParser):
             "f1": results.get("f1,none", 0),
             "f1_stderr": results.get("f1_stderr,none", 0),
         }
-        parsed_samples = self.parse_samples(raw_result["samples"])
+
+        parsed_samples = self.parse_samples(raw_result.get("samples", {}))
 
         return evaluation, parsed_samples
 
@@ -147,7 +101,6 @@ class EvaluationParserDrop(EvaluationParser):
 class EvaluationParserTriviaqa(EvaluationParser):
     def __init__(self, benchmark="triviaqa"):
         super().__init__(benchmark)
-
 
     def parse_samples(self, samples: Dict) -> Dict:
         samples = samples.get(self.benchmark, [])
@@ -204,7 +157,6 @@ class EvaluationParserTriviaqa(EvaluationParser):
 def _get_parser(benchmark: str) -> EvaluationParser:
     benchmark = benchmark.lower()
     parsers = {
-        "gsm8k": EvaluationParserGSM8K,
         "drop": EvaluationParserDrop,
         "triviaqa": EvaluationParserTriviaqa
     }
@@ -237,12 +189,11 @@ def _evaluate(model: OllamaModel, benchmark: str, num_fewshot: int=0, limit: int
     )
 
 
-def _save_results(model: OllamaModel, raw_result: Dict, evaluation: Dict, samples: Dict, output_dir: str="evaluations"):
+def _save_results(model: OllamaModel, raw_result: Dict, evaluation: Dict, samples: Dict, benchmark: str, output_dir: str="evaluations"):
     model_name = model.name 
     model_name = model_name.replace(":", "_").replace("/", "_")
-    timestamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
 
-    output_path = Path(output_dir) / model_name / timestamp
+    output_path = Path(output_dir) / model_name / benchmark
     output_path.mkdir(parents=True, exist_ok=True)
 
     with open(output_path / "raw.json", "w", encoding="utf-8") as file:
@@ -281,7 +232,7 @@ def run_evaluation(model: OllamaModel, benchmark: str, num_fewshot: int=0, limit
     eval_parser = _get_parser(benchmark.lower())
     evaluation, samples = eval_parser.parse(model, raw_result, runtime)
 
-    _save_results(model, raw_result, evaluation, samples)
+    _save_results(model, raw_result, evaluation, samples, benchmark)
 
 
 def list_benchmarks() -> List[str]:
