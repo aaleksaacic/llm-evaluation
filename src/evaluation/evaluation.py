@@ -9,7 +9,7 @@ from pathlib import Path
 from datetime import datetime
 
 
-BENCHMARKS = ["drop", "triviaqa"]
+BENCHMARKS = ["drop", "triviaqa", "coqa"]
 
 
 class EvaluationParser(ABC):
@@ -24,7 +24,6 @@ class EvaluationParser(ABC):
     @abstractmethod
     def parse(self, model: OllamaModel, raw_result: Dict, runtime: float) -> Tuple[Dict, Dict]:
         pass
-
 
 
 class EvaluationParserDrop(EvaluationParser):
@@ -96,7 +95,6 @@ class EvaluationParserDrop(EvaluationParser):
         parsed_samples = self.parse_samples(raw_result.get("samples", {}))
 
         return evaluation, parsed_samples
-
 
 
 class EvaluationParserTriviaQA(EvaluationParser):
@@ -179,11 +177,85 @@ class EvaluationParserTriviaQA(EvaluationParser):
         return evaluation, parsed_samples
 
 
+class EvaluationParserCoQA(EvaluationParser):
+    def __init__(self, benchmark="coqa"):
+        super().__init__(benchmark)
+
+    def parse_samples(self, samples: Dict) -> Dict:
+        samples = samples.get(self.benchmark, [])
+        output = []
+
+        for sample in samples:
+            doc = sample.get("doc", {})
+            answer = doc.get("answer", {})
+
+            responses = sample.get("resps", [])
+            response = ""
+            if responses and responses[0]:
+                first = responses[0]
+                response = first[0] if isinstance(first, list) else first
+
+            filtered_responses = sample.get("filtered_resps", [])
+            filtered_response = filtered_responses[0] if filtered_responses else ""
+
+            output.append({
+                "doc_id": sample.get("doc_id", -1),
+                "question_id": doc.get("question_id", ""),
+                "question": doc.get("question", ""),
+                "question_source": doc.get("question_source", ""),
+
+                "answer": answer.get("value", ""),
+                "aliases": answer.get("aliases", []),
+                "normalized_aliases": answer.get("normalized_aliases", []),
+                "answer_type": answer.get("type", ""),
+
+                "target": sample.get("target", []),
+                "response": response,
+                "filtered_response": filtered_response,
+                "filter": sample.get("filter", ""),
+
+                "exact_match": sample.get("exact_match", 0.0),
+
+                "doc_hash": sample.get("doc_hash", ""),
+                "prompt_hash": sample.get("prompt_hash", ""),
+                "target_hash": sample.get("target_hash", ""),
+            })
+
+        return {"samples": output}
+
+    def parse(self, model: OllamaModel, raw_result: Dict, runtime: float) -> Tuple[Dict, Dict]:
+        results = raw_result.get("results", {}).get(self.benchmark, {})
+
+        samples_info = raw_result.get("n-samples", {}).get(self.benchmark, {})
+        sample_count = results.get("sample_len", 0)
+
+        evaluation = {
+            "model": model.to_json(),
+            "benchmark": self.benchmark,
+            "benchmark_version": raw_result.get("versions", {}).get(self.benchmark),
+            "num_fewshot": raw_result.get("n-shot", {}).get(self.benchmark, 0),
+            "samples": sample_count,
+            "original_samples": samples_info.get("original", 0),
+            "effective_samples": samples_info.get("effective", 0),
+            "runtime": runtime,
+            "time_per_sample": runtime / sample_count if sample_count else 0,
+            "em": results.get("em,none"),
+            "em_stderr": results.get("em_stderr,none"),
+            "f1": results.get("f1,none"),
+            "f1_stderr": results.get("f1_stderr,none")
+        }
+
+        parsed_samples = self.parse_samples(raw_result.get("samples", {}))
+
+        return evaluation, parsed_samples
+
+
 def _get_parser(benchmark: str) -> EvaluationParser:
     benchmark = benchmark.lower()
     parsers = {
         "drop": EvaluationParserDrop,
-        "triviaqa": EvaluationParserTriviaQA
+        "triviaqa": EvaluationParserTriviaQA,
+        "coqa": EvaluationParserCoQA,
     }
     parser = parsers.get(benchmark)
 
