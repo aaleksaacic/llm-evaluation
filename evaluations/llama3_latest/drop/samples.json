@@ -1,0 +1,829 @@
+{
+    "samples": [
+        {
+            "doc_id": 0,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "Who scored the first touchdown of the game?",
+            "answers": [
+                "Chaz Schilens",
+                "JaMarcus Russell"
+            ],
+            "response": "According to the text, Chaz Schilens scored the first touchdown of the game with a 20-yard reception from JaMarcus Russell in the first quarter",
+            "filtered_response": "According to the text, Chaz Schilens scored the first touchdown of the game with a 20-yard reception from JaMarcus Russell in the first quarter",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.19,
+            "doc_hash": "2666b3740cbd5a08ed52d653d5d85f2aacb383fc6412ec80d80a56107fbdffd0",
+            "prompt_hash": "ede8cc8edbf5aee4a593313dc42231afd402e168b966fde03ef8575a5a43cc43",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 1,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many field goals did Kris Brown kick?",
+            "answers": [
+                "3",
+                "2"
+            ],
+            "response": "Kris Brown kicked 3 field goals: 53 yards, 24 yards, and 40 yards",
+            "filtered_response": "Kris Brown kicked 3 field goals: 53 yards, 24 yards, and 40 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.17,
+            "doc_hash": "d7196969abd6dc4fd925e903ded7a66e0ca43d1f5d3e3ca30d5389a5cf348f40",
+            "prompt_hash": "61dfaeb799079e8dfa3932f352a26d958eaf6e75b760a22e88e8e15a48d3bd16",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 2,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "Which team won the game?",
+            "answers": [
+                "Raiders",
+                "the Raiders"
+            ],
+            "response": "The Oakland Raiders won the game",
+            "filtered_response": "The Oakland Raiders won the game",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.4,
+            "doc_hash": "c5004424241f5884c58c9fc03eef574d5c8daf3f8c2eb93e730c22e6b7b18ec2",
+            "prompt_hash": "ca751e50810f83eefff182905d181756dc651ba34e0e7cdb3d79d1677c2fa737",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 3,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many field goals did both teams kick in the first half?",
+            "answers": [
+                "2"
+            ],
+            "response": "According to the text:\n\n* Oakland's Sebastian Janikowski kicked two field goals: a 33-yard and a 30-yard",
+            "filtered_response": "According to the text:\n\n* Oakland's Sebastian Janikowski kicked two field goals: a 33-yard and a 30-yard",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "fca89b9d2ada078a6a75a3b53323018c670cbfd96eb64794550c366abb2883df",
+            "prompt_hash": "115250fa41da8e543be1418f433c48e3b804f15c64b2f13b697f6eb3cbac8d29",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 4,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many more yards was Kris Browns's first field goal over his second?",
+            "answers": [
+                "29",
+                "20"
+            ],
+            "response": "Kris Brown's first field goal was 53 yards, and his second field goal was 24 yards",
+            "filtered_response": "Kris Brown's first field goal was 53 yards, and his second field goal was 24 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "7f8e0bd324e73150dbf4fa21bcb6c2ff5b151e5074e817fad4c3dc28fd14e680",
+            "prompt_hash": "f2b092359a2f07fb195d9c0fabbdfd38e24c1cfa6b90c92ed144bb2572d52206",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 5,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "Who threw the longest pass?",
+            "answers": [
+                "Russell",
+                "JaMarcus Russell",
+                "29"
+            ],
+            "response": "According to the text, Johnnie Lee Higgins caught a 29-yard touchdown pass from JaMarcus Russell",
+            "filtered_response": "According to the text, Johnnie Lee Higgins caught a 29-yard touchdown pass from JaMarcus Russell",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.25,
+            "doc_hash": "4b9ce44c7eac4fb5375a5637cb0d6ca8b1ace66ea13192959fa71401d4e9fd43",
+            "prompt_hash": "b0c460cfb6260aa5c0c77da73d06c5384b81988f6d09588427164b3409e7cbba",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 6,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards was the longest touchdown of the game?",
+            "answers": [
+                "80-yard",
+                "80-yard punt return",
+                "80"
+            ],
+            "response": "The longest touchdown of the game was an 80-yard punt return for a touchdown",
+            "filtered_response": "The longest touchdown of the game was an 80-yard punt return for a touchdown",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.57,
+            "doc_hash": "9dbe92a60f3fb279d815b3421840d8b7994eb610499a4715a968a6f4d6dfdb38",
+            "prompt_hash": "fbbddfe2a5f7e32efff32788d5f87ed1d3e17c31339758463b7af933a730b26e",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 7,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many field goals did Sebastian Janikowski and Kris Brown both score each?",
+            "answers": [
+                "2",
+                "5"
+            ],
+            "response": "According to the text:\n\n* Sebastian Janikowski scored two field goals: 33 yards and 30 yards",
+            "filtered_response": "According to the text:\n\n* Sebastian Janikowski scored two field goals: 33 yards and 30 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "2511a471b81c25d9e02bb920a680e2d0e41da5e081c5f6ee23de203584d904ab",
+            "prompt_hash": "d2eecc7f114617cdb7722ca0588408d8481c81689a8854b2253c272a896ba898",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 8,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards difference is there between Sebastian Janikowski's longest field goal and his shortest field goal?",
+            "answers": [
+                "3"
+            ],
+            "response": "The answer is 3 yards",
+            "filtered_response": "The answer is 3 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.4,
+            "doc_hash": "30bb07d55be596b5f2436e1fdff1f6ff0e8638707a8cd44c0a1acfd987408a29",
+            "prompt_hash": "619e3b4436ee29c2d2b10bca34b76b0c32a9fff5e09b4a0aceeb4be23e3222bc",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 9,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards difference is there between Kris Brown's longest and shortest field goals?",
+            "answers": [
+                "29"
+            ],
+            "response": "The answer can be found by subtracting the shortest field goal (24 yards) from the longest field goal (53 yards):\n\n53 - 24 = 29\n\nSo, there is a 29-yard difference between Kris Brown's longest and shortest field goals",
+            "filtered_response": "The answer can be found by subtracting the shortest field goal (24 yards) from the longest field goal (53 yards):\n\n53 - 24 = 29\n\nSo, there is a 29-yard difference between Kris Brown's longest and shortest field goals",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.07,
+            "doc_hash": "6ce0f3f45d3aa1298891739befb2d29ae6912a4c89e0e13019e09d880988b793",
+            "prompt_hash": "4fc8924177fe49ef0adfc1cd38eb96fcff9e168216db7abfcb9a57b0346810eb",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 10,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards longer was the 80-yard punt than the touchdown pass from Russell to Johnnie Lee Higgins?",
+            "answers": [
+                "51"
+            ],
+            "response": "The 80-yard punt return for a touchdown is 60 yards longer than the 20-yard touchdown pass from Russell to Johnnie Lee Higgins",
+            "filtered_response": "The 80-yard punt return for a touchdown is 60 yards longer than the 20-yard touchdown pass from Russell to Johnnie Lee Higgins",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "509054fb2a6a33d6345a73975bf6e587013fe254ba5f5cbc905e82ff74671bc9",
+            "prompt_hash": "37d67fabc653ca376d45c7464ce923d6f38df0a0730e18fc52ccbdfbaaaee3f6",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 11,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many touchdowns were scored in the game?",
+            "answers": [
+                "4"
+            ],
+            "response": "There were 4 touchdowns scored in the game:\n\n1",
+            "filtered_response": "There were 4 touchdowns scored in the game:\n\n1",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.22,
+            "doc_hash": "0f424361cecf3a123a5e60de967ec90f88abe6c21ad489c99d4de5cd5d0c7fb8",
+            "prompt_hash": "796c4c52c30b2130d3d6e0134d82dccb23b72b1dd6e429970c472309309a2b3c",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 12,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many of the touchdowns were passing touchdowns?",
+            "answers": [
+                "2"
+            ],
+            "response": "There were 3 passing touchdowns:\n\n1",
+            "filtered_response": "There were 3 passing touchdowns:\n\n1",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "b99ade2391cb8bc6d59e2328f5b6b63d5a95352a0fe55f5a69576ab4800209a5",
+            "prompt_hash": "4f5719c072a53847d39a057fc800ababa9e72a400bd11a18ee1b7bc9f1b39c34",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 13,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards was the longest passing touchdown?",
+            "answers": [
+                "29"
+            ],
+            "response": "The longest passing touchdown was 29 yards",
+            "filtered_response": "The longest passing touchdown was 29 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.29,
+            "doc_hash": "6b632de672f070fcd3d9435923670ca40ef2f2105dce6f702d9689f6891a237f",
+            "prompt_hash": "127d281ea8c339be5782d13677ad5b5c9b52516f4a38219a0629f536c2c9a08a",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 14,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards longer was the longest passing touchdown than the shortest?",
+            "answers": [
+                "9"
+            ],
+            "response": "The longest passing touchdown was 29 yards (from Russell to Higgins), and the shortest was 20 yards (from Russell to Schilens)",
+            "filtered_response": "The longest passing touchdown was 29 yards (from Russell to Higgins), and the shortest was 20 yards (from Russell to Schilens)",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "1c95412597a663b5b2a17e7c1e0b2f5c905cbce1b6045082d57af752d6d18d50",
+            "prompt_hash": "c7d8d585c991226e7f3059a2045c65fa441d8c9760f685591adb6612b2bacbf2",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 15,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many field goals were scored in the game?",
+            "answers": [
+                "5"
+            ],
+            "response": "According to the text, there were three field goals scored in the game:\n\n1",
+            "filtered_response": "According to the text, there were three field goals scored in the game:\n\n1",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "43d97983b37f67f9e46b20a871506f3fd52f7d6db2ee00a44b722013186e1e94",
+            "prompt_hash": "a7cfbf902282ff05e8354c4219311d095fbf1986fc74cb9bf50485fa51ea31dd",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 16,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards was the longest field goal in the game?",
+            "answers": [
+                "53"
+            ],
+            "response": "The longest field goal in the game was 53 yards, kicked by Kris Brown of the Houston Texans",
+            "filtered_response": "The longest field goal in the game was 53 yards, kicked by Kris Brown of the Houston Texans",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.12,
+            "doc_hash": "1982e633d97a9d4fd5b15c39376ed06edc3c79fbe6208bbb740c6f21728d1f06",
+            "prompt_hash": "eb21e4c7edddbc7997d2288e6a4e61992de4d91a2fac88b8e4e212831abdd723",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 17,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards was the shortest field goal in the game?",
+            "answers": [
+                "24"
+            ],
+            "response": "The shortest field goal in the game was 24 yards",
+            "filtered_response": "The shortest field goal in the game was 24 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.22,
+            "doc_hash": "7316bab275a9c5fb386b5350791c976f193841563557a19e368aec1dcd7d932c",
+            "prompt_hash": "65955c5bc6e7bf5e344f7e727c5280dbd47316287472388e524b5a6fb30cd625",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 18,
+            "passage": "Hoping to rebound from their loss to the Patriots, the Raiders stayed at home for a Week 16 duel with the Houston Texans.  Oakland would get the early lead in the first quarter as quarterback JaMarcus Russell completed a 20-yard touchdown pass to rookie wide receiver Chaz Schilens.  The Texans would respond with fullback Vonta Leach getting a 1-yard touchdown run, yet the Raiders would answer with kicker Sebastian Janikowski getting a 33-yard and a 30-yard field goal.  Houston would tie the game in the second quarter with kicker Kris Brown getting a 53-yard and a 24-yard field goal. Oakland would take the lead in the third quarter with wide receiver Johnnie Lee Higgins catching a 29-yard touchdown pass from Russell, followed up by an 80-yard punt return for a touchdown.  The Texans tried to rally in the fourth quarter as Brown nailed a 40-yard field goal, yet the Raiders' defense would shut down any possible attempt.",
+            "question": "How many yards longer was the longest field goal than the shortest?",
+            "answers": [
+                "29"
+            ],
+            "response": "The shortest field goal was 24 yards, and the longest was 53 yards",
+            "filtered_response": "The shortest field goal was 24 yards, and the longest was 53 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "35412139c44dc14b077f54e03e4a4e0f483d3742a2cc973312b1e47c67016ee1",
+            "prompt_hash": "3ceaea87485bb18afd7e481c22538878377d80d3f375235442e2c64e2b9b013d",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 19,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "Which Bengals receiver scored two touchdowns?",
+            "answers": [
+                "T. J. Houshmandzadeh",
+                "Houshmandzadeh"
+            ],
+            "response": "T",
+            "filtered_response": "T",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.5,
+            "doc_hash": "546695f1e440192996d76bce6d03ba5f0cc5d3ce5f0675dd1ebba86a8fb3fbf1",
+            "prompt_hash": "d60e73e98e96a5d28d73a3b3fdfaf881108a340e4df2c5297fd1d7c4ca220155",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 20,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "Who caught the last touchdown of the game?",
+            "answers": [
+                "WR Patrick Crayton",
+                "Patrick Crayton"
+            ],
+            "response": "According to the text, the player who caught the last touchdown of the game was Patrick Crayton, a wide receiver for the Dallas Cowboys",
+            "filtered_response": "According to the text, the player who caught the last touchdown of the game was Patrick Crayton, a wide receiver for the Dallas Cowboys",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.2,
+            "doc_hash": "0025cc9f77185b773ba2c6a1d0027e18f7fe7444ce67a60b7a8c1d069685d1a4",
+            "prompt_hash": "a53050b90ca5ae221640ef7f3759f1d7ff3a13a708fe2e49c694dc14ec5f2d81",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 21,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many field goals did Shayne Graham kick in the first half?",
+            "answers": [
+                "2",
+                "3"
+            ],
+            "response": "Shayne Graham kicked two field goals in the first half: one from 41 yards and another from 31 yards",
+            "filtered_response": "Shayne Graham kicked two field goals in the first half: one from 41 yards and another from 31 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "ef4def75b7ba44210bcb5847796e77f8cf8db3316d3ab17bf8cd470fb7b873c2",
+            "prompt_hash": "dfd7f2d2b7a3b3cf1530b9d66db995197599e2c1e14e0b8135fc068438d9e51d",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 22,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "Which player had the longest rushing TD?",
+            "answers": [
+                "Felix Jones",
+                "Terrell Owens"
+            ],
+            "response": "Felix Jones, with a 33-yard touchdown run",
+            "filtered_response": "Felix Jones, with a 33-yard touchdown run",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.44,
+            "doc_hash": "cfe952840dbdac07e9d8495b131a57c91d88ee45514464d3cbcf7e45a298fa08",
+            "prompt_hash": "78aab51b0b2c77e0219e78b93d0ae48844face8761020a2a7ba8df24a91ae190",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 23,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "What was the longest TD pass of the game?",
+            "answers": [
+                "57-yard",
+                "57"
+            ],
+            "response": "The longest TD pass of the game was 57 yards, completed by Tony Romo to Terrell Owens",
+            "filtered_response": "The longest TD pass of the game was 57 yards, completed by Tony Romo to Terrell Owens",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.12,
+            "doc_hash": "e6c97ae3e96f018f92c3e53cc9e59efab7d2d4385357a35b586546046fe3d28b",
+            "prompt_hash": "795379b7db59e563007d4f9b8eaebd1d9ca6cc61b7169b8b557dea46e625b54b",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 24,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many second quarter field goals did the Bengals get?",
+            "answers": [
+                "2"
+            ],
+            "response": "According to the text, in the second quarter, the Bengals got two field goals: one of 41 yards and another of 31 yards",
+            "filtered_response": "According to the text, in the second quarter, the Bengals got two field goals: one of 41 yards and another of 31 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "a5342a4018de82245a499391ced1c6456a5ed0cb6f748f45ad776496b86a76ea",
+            "prompt_hash": "f315b3915660e91fa36c2234e13d1b83621d08cca2bcd448d9a594a7c21686d1",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 25,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "Which team scored the final TD of the game?",
+            "answers": [
+                "Dallas"
+            ],
+            "response": "The Cowboys, with Tony Romo completing a 15-yard TD pass to WR Patrick Crayton",
+            "filtered_response": "The Cowboys, with Tony Romo completing a 15-yard TD pass to WR Patrick Crayton",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "2753f1be4e48a8e9c6d56a6e745a06448ab474b743d9168e521fa77e6df721fb",
+            "prompt_hash": "9667e0cdbffc1835d2f8e6a29eb912a23d1ecaa6151bf145b41bc5f5108a3c59",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 26,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many touchdowns did T.J. Houshmandzadeh have?",
+            "answers": [
+                "2"
+            ],
+            "response": "T",
+            "filtered_response": "T",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "32abc273d203e5ba1fc52ce8220faaa4812b375b3dd94f45211e888b8e445a71",
+            "prompt_hash": "85ea7c78eeec91668e48ce2b60d82a441be252e1827f64212cf864344430655d",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 27,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many touchdowns did Jones have?",
+            "answers": [
+                "1"
+            ],
+            "response": "According to the text, Felix Jones had only 1 touchdown, which was a 33-yard TD run in the first quarter",
+            "filtered_response": "According to the text, Felix Jones had only 1 touchdown, which was a 33-yard TD run in the first quarter",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.11,
+            "doc_hash": "6ea6869bd72b1fdba0dc4b9a1c5ebbcc0682567c749bf75aa04cbd89ee04f666",
+            "prompt_hash": "69d42c6571d38058f8ca0f39ead7f489d702a53ffa37599b58d0b7a6c2cafcbb",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 28,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many passed did Houshmandzadeh catch?",
+            "answers": [
+                "2"
+            ],
+            "response": "According to the text, T",
+            "filtered_response": "According to the text, T",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "1b8a020c5bacd8d5cd5cc434f2283e2964cda2e94b29323b6e943c0f53350912",
+            "prompt_hash": "129854d9551aedabf6d52f918dc732a91426a9ecdafab9b4226c596af4e6060b",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 29,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many touchdowns did Crayton have?",
+            "answers": [
+                "1"
+            ],
+            "response": "According to the text, Terrell Owens had a touchdown catch, not Patrick Crayson",
+            "filtered_response": "According to the text, Terrell Owens had a touchdown catch, not Patrick Crayson",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "8fd4ed3ea4fdfbc12a878a0042a8fa3a1223a0194438214bbc67e353c83656ff",
+            "prompt_hash": "5fb82b58efed86c8707f539300456a0770bbc37ab11eb10d7dec3454b0960bbd",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 30,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many wins did the Bengals have before this game?",
+            "answers": [
+                "0"
+            ],
+            "response": "According to the text, the Bengals were \"still searching for their first win\", which means they had zero wins before this game",
+            "filtered_response": "According to the text, the Bengals were \"still searching for their first win\", which means they had zero wins before this game",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "04a1fb4e3248aaf6e1b129a09a7e7aa5a9d1f122928200724fd3e1204b536823",
+            "prompt_hash": "842aca7f4348677d526d709a9dc9b2a31dd4d299c4677547e49300a4cbcf172b",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 31,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many points did Dallas score in the first quarter?",
+            "answers": [
+                "10",
+                "17"
+            ],
+            "response": "Dallas scored 7 points in the first quarter, consisting of a 30-yard field goal by Nick Folk and a 33-yard touchdown run by Felix Jones",
+            "filtered_response": "Dallas scored 7 points in the first quarter, consisting of a 30-yard field goal by Nick Folk and a 33-yard touchdown run by Felix Jones",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "7a470907ec4842735f5e825c2bb528efff05f384d839a6ab969ea4cdbddbc087",
+            "prompt_hash": "a2ffb56a2bff43a609f711d77970ae44a85e9bb8fdb38d482934505776edfcaa",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 32,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many field goals did the Bengals have in the first half?",
+            "answers": [
+                "2"
+            ],
+            "response": "The Bengals had two field goals in the first half: one from 41 yards and another from 31 yards",
+            "filtered_response": "The Bengals had two field goals in the first half: one from 41 yards and another from 31 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "bc144d603255729dde970f92b2a10891cc2464dff09628f4ce0b12f678656e56",
+            "prompt_hash": "87439f9ba57b13c53b23d652b80dbbb4429381d13233671831992a57a297cf11",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 33,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "Which team scored the least points?",
+            "answers": [
+                "Bengals",
+                "Cowboys"
+            ],
+            "response": "The Cincinnati Bengals scored the least points, with a total of 24 points",
+            "filtered_response": "The Cincinnati Bengals scored the least points, with a total of 24 points",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.2,
+            "doc_hash": "5d941ebef864c29c8197c212ccb42e224993f32bed2a28cddfb493ac5b2df4d6",
+            "prompt_hash": "04eabc5071a1824060a46286c8a4db933fca7cd87d511277b482f6a397b0d722",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 34,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many field goals were there in the fourth quarter?",
+            "answers": [
+                "1"
+            ],
+            "response": "According to the text, there was only one field goal in the fourth quarter, which was a 40-yard field goal by Shayne Graham for the Bengals",
+            "filtered_response": "According to the text, there was only one field goal in the fourth quarter, which was a 40-yard field goal by Shayne Graham for the Bengals",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "1e05d73c2b8dca848d949476a6ac5c5b874c3830fec28e02f0bb07ce6a275455",
+            "prompt_hash": "62bc3c6e13c4595b8da9686cb6f0bf1b3a7f52bbbbed64a6a9f6fa890e5df527",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 35,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many touchdown passes did Tony Romo throw?",
+            "answers": [
+                "3"
+            ],
+            "response": "Tony Romo threw 3 touchdown passes: one to Jason Witten, one to Terrell Owens, and one to Patrick Crayton",
+            "filtered_response": "Tony Romo threw 3 touchdown passes: one to Jason Witten, one to Terrell Owens, and one to Patrick Crayton",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.12,
+            "doc_hash": "3b8396a01cd9fbe83eadca3b928cb9cd3bd8bc0cdd7775eadc679dbd010f2467",
+            "prompt_hash": "f6fb3f67dd3247a4af4ebccd021c8b7dc6d2b91d3dad59fda701c95d2555b6ae",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 36,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "Which player had the longest touchdown reception?",
+            "answers": [
+                "WR Terrell Owens",
+                "Terrell Owens"
+            ],
+            "response": "Terrell Owens had the longest touchdown reception, which was 57 yards",
+            "filtered_response": "Terrell Owens had the longest touchdown reception, which was 57 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.33,
+            "doc_hash": "3a9e4d2ab95238309037d90dc8c5d244288de061261eaecd138a874f0a3aa015",
+            "prompt_hash": "c40ba200767a66fcf7b8e03ff49eb8f2819f525bad3219822929ced96b5e25a2",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 37,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many times did the Cowboys score in the first half?",
+            "answers": [
+                "3"
+            ],
+            "response": "The Cowboys scored three times in the first half: Nick Folk's 30-yard field goal, Felix Jones' 33-yard touchdown run, and Tony Romo's 4-yard touchdown pass to Jason Witten",
+            "filtered_response": "The Cowboys scored three times in the first half: Nick Folk's 30-yard field goal, Felix Jones' 33-yard touchdown run, and Tony Romo's 4-yard touchdown pass to Jason Witten",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "13124df7b2e020033c762c4196ea0cabac2aed6e47836f9316194ce263e0aea2",
+            "prompt_hash": "6624233730bf241e5e3887da6f04fe105a18503a263ee89e9e3697b2d270a940",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 38,
+            "passage": "Still searching for their first win, the Bengals flew to Texas Stadium for a Week 5 interconference duel with the Dallas Cowboys.  In the first quarter, Cincinnati trailed early as Cowboys kicker Nick Folk got a 30-yard field goal, along with RB Felix Jones getting a 33-yard TD run.  In the second quarter, Dallas increased its lead as QB Tony Romo completed a 4-yard TD pass to TE Jason Witten.  The Bengals would end the half with kicker Shayne Graham getting a 41-yard and a 31-yard field goal. In the third quarter, Cincinnati tried to rally as QB Carson Palmer completed an 18-yard TD pass to WR T. J. Houshmandzadeh.  In the fourth quarter, the Bengals got closer as Graham got a 40-yard field goal, yet the Cowboys answered with Romo completing a 57-yard TD pass to WR Terrell Owens.  Cincinnati tried to come back as Palmer completed a 10-yard TD pass to Houshmandzadeh (with a failed 2-point conversion), but Dallas pulled away with Romo completing a 15-yard TD pass to WR Patrick Crayton.",
+            "question": "How many first-half field goals were kicked by Shayne Graham?",
+            "answers": [
+                "2"
+            ],
+            "response": "Shayne Graham kicked two first-half field goals: one from 41 yards and another from 31 yards",
+            "filtered_response": "Shayne Graham kicked two first-half field goals: one from 41 yards and another from 31 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "7f6efbbd9f73ef1519c272681ef6c413391108f7afdea5cc2c511257d0d5c410",
+            "prompt_hash": "4984e13721d2d670ac8d6fc4de01b214aa022cb9c513c0c4a6b317e848ab41d3",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 39,
+            "passage": "Coming off their road loss to Green Bay, Washington returned home for a duel at FedExField with the Detroit Lions, matching up with them for the first time since 2010, but the first time in DC since 2007. After teams exchanged punts in the first, Washington struck first when Lions quarterback Matthew Stafford was intercepted by Redskins cornerback DeAngelo Hall who returned the interception 9 yards for a 7-0 Washington lead.Detroit responded right away, however, as running back Joique Bell broke numerous tackles on his way to a 12-yard touchdown, evening the score at 7-7. The first quarter would conclude without any further scoring. Early in the second, Detroit finished off a drive with Stafford finding tight end Joseph Fauria for a 5-yard score to give Detroit the 14-7 lead. Later in the second, after a few missed opportunities by both teams, Redskins running back Alfred Morris took off for a 30-yard score, evening the score at 14-14 late in the second. Washington's much-maligned defense, however, could not hold it and Detroit retook the lead before halftime thanks to a David Akers 32-yard field goal, giving Detroit a 17-14 edge and halfway to its first win ever in Washington. Early in the third, Washington was able to equalize with John Potter making his first career field goal from 43 yards out.Both teams failed to score again, and the teams went into the final quarter tied at 17. Early in the fourth, Detroit took the lead again, this time by way of Akers hitting a 28-yard field goal, giving Detroit a 20-17 lead. On Washington's ensuing possession, it appeared as if Washington took the lead, as Robert Griffin III found wide receiver Aldrick Robinson for a 57-yard score and an apparent 24-20 lead. However, upon video replay, it showed Robinson was bobbling the ball as he fell to the ground, thus the apparent pass was ruled incomplete, and Washington could not score again, punting. Detroit marched down the field and all but sealed the deal, as Stafford connected with superstar Calvin Johnson with just under four minutes remaining in the game. Washington didn't give up, however, and John Potter connected from 21 yards out to cut the lead to 27-20. However, after not recovering the onside kick, Washington needed to stop Detroit. They did this, and got the ball back with just under 50 seconds remaining. Washington got to midfield, but Griffin's hail mary pass was off the mark, and Washington lost once again. With the loss. Washington fell to 0-3 for the first time since 2001, and also lost to the Detroit Lions for the third straight time, having not beaten them since 2008 when they didn't even manage to win a single game. However, Washington lost to Detroit at home for the first time since 1935, when they were still the Boston Redskins. They had never, prior to this day, lost to Detroit in Washington or Landover.",
+            "question": "What was the score at the end of the first quarter?",
+            "answers": [
+                "7-7",
+                "7–7"
+            ],
+            "response": "The score at the end of the first quarter was 7-7",
+            "filtered_response": "The score at the end of the first quarter was 7-7",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.22,
+            "doc_hash": "7a7a9e898906ae7833c517bb43b209a5f33346b924c24db6510e8744d14164f0",
+            "prompt_hash": "537a9d746327f8dbb01c67308c4ba0cde6fc7a9891055f39535e612f1a56ef10",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 40,
+            "passage": "Coming off their road loss to Green Bay, Washington returned home for a duel at FedExField with the Detroit Lions, matching up with them for the first time since 2010, but the first time in DC since 2007. After teams exchanged punts in the first, Washington struck first when Lions quarterback Matthew Stafford was intercepted by Redskins cornerback DeAngelo Hall who returned the interception 9 yards for a 7-0 Washington lead.Detroit responded right away, however, as running back Joique Bell broke numerous tackles on his way to a 12-yard touchdown, evening the score at 7-7. The first quarter would conclude without any further scoring. Early in the second, Detroit finished off a drive with Stafford finding tight end Joseph Fauria for a 5-yard score to give Detroit the 14-7 lead. Later in the second, after a few missed opportunities by both teams, Redskins running back Alfred Morris took off for a 30-yard score, evening the score at 14-14 late in the second. Washington's much-maligned defense, however, could not hold it and Detroit retook the lead before halftime thanks to a David Akers 32-yard field goal, giving Detroit a 17-14 edge and halfway to its first win ever in Washington. Early in the third, Washington was able to equalize with John Potter making his first career field goal from 43 yards out.Both teams failed to score again, and the teams went into the final quarter tied at 17. Early in the fourth, Detroit took the lead again, this time by way of Akers hitting a 28-yard field goal, giving Detroit a 20-17 lead. On Washington's ensuing possession, it appeared as if Washington took the lead, as Robert Griffin III found wide receiver Aldrick Robinson for a 57-yard score and an apparent 24-20 lead. However, upon video replay, it showed Robinson was bobbling the ball as he fell to the ground, thus the apparent pass was ruled incomplete, and Washington could not score again, punting. Detroit marched down the field and all but sealed the deal, as Stafford connected with superstar Calvin Johnson with just under four minutes remaining in the game. Washington didn't give up, however, and John Potter connected from 21 yards out to cut the lead to 27-20. However, after not recovering the onside kick, Washington needed to stop Detroit. They did this, and got the ball back with just under 50 seconds remaining. Washington got to midfield, but Griffin's hail mary pass was off the mark, and Washington lost once again. With the loss. Washington fell to 0-3 for the first time since 2001, and also lost to the Detroit Lions for the third straight time, having not beaten them since 2008 when they didn't even manage to win a single game. However, Washington lost to Detroit at home for the first time since 1935, when they were still the Boston Redskins. They had never, prior to this day, lost to Detroit in Washington or Landover.",
+            "question": "How many points were scored in the first quarter?",
+            "answers": [
+                "7",
+                "14"
+            ],
+            "response": "According to the text, the only score in the first quarter was a touchdown by Joique Bell, which made the score 7-7",
+            "filtered_response": "According to the text, the only score in the first quarter was a touchdown by Joique Bell, which made the score 7-7",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.12,
+            "doc_hash": "aaeed4717683578794ce7e7b80e8fc4c50cacc32b9496ab70d15085851123060",
+            "prompt_hash": "c39a27788446636345baf16e2d5c045f04dd3b4b019c178a929e6d315c2e1deb",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 41,
+            "passage": "Coming off their road loss to Green Bay, Washington returned home for a duel at FedExField with the Detroit Lions, matching up with them for the first time since 2010, but the first time in DC since 2007. After teams exchanged punts in the first, Washington struck first when Lions quarterback Matthew Stafford was intercepted by Redskins cornerback DeAngelo Hall who returned the interception 9 yards for a 7-0 Washington lead.Detroit responded right away, however, as running back Joique Bell broke numerous tackles on his way to a 12-yard touchdown, evening the score at 7-7. The first quarter would conclude without any further scoring. Early in the second, Detroit finished off a drive with Stafford finding tight end Joseph Fauria for a 5-yard score to give Detroit the 14-7 lead. Later in the second, after a few missed opportunities by both teams, Redskins running back Alfred Morris took off for a 30-yard score, evening the score at 14-14 late in the second. Washington's much-maligned defense, however, could not hold it and Detroit retook the lead before halftime thanks to a David Akers 32-yard field goal, giving Detroit a 17-14 edge and halfway to its first win ever in Washington. Early in the third, Washington was able to equalize with John Potter making his first career field goal from 43 yards out.Both teams failed to score again, and the teams went into the final quarter tied at 17. Early in the fourth, Detroit took the lead again, this time by way of Akers hitting a 28-yard field goal, giving Detroit a 20-17 lead. On Washington's ensuing possession, it appeared as if Washington took the lead, as Robert Griffin III found wide receiver Aldrick Robinson for a 57-yard score and an apparent 24-20 lead. However, upon video replay, it showed Robinson was bobbling the ball as he fell to the ground, thus the apparent pass was ruled incomplete, and Washington could not score again, punting. Detroit marched down the field and all but sealed the deal, as Stafford connected with superstar Calvin Johnson with just under four minutes remaining in the game. Washington didn't give up, however, and John Potter connected from 21 yards out to cut the lead to 27-20. However, after not recovering the onside kick, Washington needed to stop Detroit. They did this, and got the ball back with just under 50 seconds remaining. Washington got to midfield, but Griffin's hail mary pass was off the mark, and Washington lost once again. With the loss. Washington fell to 0-3 for the first time since 2001, and also lost to the Detroit Lions for the third straight time, having not beaten them since 2008 when they didn't even manage to win a single game. However, Washington lost to Detroit at home for the first time since 1935, when they were still the Boston Redskins. They had never, prior to this day, lost to Detroit in Washington or Landover.",
+            "question": "how many yards did Hall intercept?",
+            "answers": [
+                "9"
+            ],
+            "response": "9 yards",
+            "filtered_response": "9 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.67,
+            "doc_hash": "0850f5a580de56dc8c16503621caf99a458b4cc5d513100477705a64c98f6497",
+            "prompt_hash": "206855a07de1a6a60851aab6f9513737efcde5e884854e31983edb54cc0ee0f6",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 42,
+            "passage": "Coming off their road loss to Green Bay, Washington returned home for a duel at FedExField with the Detroit Lions, matching up with them for the first time since 2010, but the first time in DC since 2007. After teams exchanged punts in the first, Washington struck first when Lions quarterback Matthew Stafford was intercepted by Redskins cornerback DeAngelo Hall who returned the interception 9 yards for a 7-0 Washington lead.Detroit responded right away, however, as running back Joique Bell broke numerous tackles on his way to a 12-yard touchdown, evening the score at 7-7. The first quarter would conclude without any further scoring. Early in the second, Detroit finished off a drive with Stafford finding tight end Joseph Fauria for a 5-yard score to give Detroit the 14-7 lead. Later in the second, after a few missed opportunities by both teams, Redskins running back Alfred Morris took off for a 30-yard score, evening the score at 14-14 late in the second. Washington's much-maligned defense, however, could not hold it and Detroit retook the lead before halftime thanks to a David Akers 32-yard field goal, giving Detroit a 17-14 edge and halfway to its first win ever in Washington. Early in the third, Washington was able to equalize with John Potter making his first career field goal from 43 yards out.Both teams failed to score again, and the teams went into the final quarter tied at 17. Early in the fourth, Detroit took the lead again, this time by way of Akers hitting a 28-yard field goal, giving Detroit a 20-17 lead. On Washington's ensuing possession, it appeared as if Washington took the lead, as Robert Griffin III found wide receiver Aldrick Robinson for a 57-yard score and an apparent 24-20 lead. However, upon video replay, it showed Robinson was bobbling the ball as he fell to the ground, thus the apparent pass was ruled incomplete, and Washington could not score again, punting. Detroit marched down the field and all but sealed the deal, as Stafford connected with superstar Calvin Johnson with just under four minutes remaining in the game. Washington didn't give up, however, and John Potter connected from 21 yards out to cut the lead to 27-20. However, after not recovering the onside kick, Washington needed to stop Detroit. They did this, and got the ball back with just under 50 seconds remaining. Washington got to midfield, but Griffin's hail mary pass was off the mark, and Washington lost once again. With the loss. Washington fell to 0-3 for the first time since 2001, and also lost to the Detroit Lions for the third straight time, having not beaten them since 2008 when they didn't even manage to win a single game. However, Washington lost to Detroit at home for the first time since 1935, when they were still the Boston Redskins. They had never, prior to this day, lost to Detroit in Washington or Landover.",
+            "question": "how many yards did Morris take off?",
+            "answers": [
+                "30"
+            ],
+            "response": "According to the text, Alfred Morris took off for a 30-yard score",
+            "filtered_response": "According to the text, Alfred Morris took off for a 30-yard score",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.17,
+            "doc_hash": "625eed1e454f2c29a352f6fa44a17309d1335710bcab1d99e44d9245ef263c87",
+            "prompt_hash": "99f1a2af1347d0b5e7832cdb390df498b860c6bdee3af161a163d1c9565d940e",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 43,
+            "passage": "Coming off their road loss to Green Bay, Washington returned home for a duel at FedExField with the Detroit Lions, matching up with them for the first time since 2010, but the first time in DC since 2007. After teams exchanged punts in the first, Washington struck first when Lions quarterback Matthew Stafford was intercepted by Redskins cornerback DeAngelo Hall who returned the interception 9 yards for a 7-0 Washington lead.Detroit responded right away, however, as running back Joique Bell broke numerous tackles on his way to a 12-yard touchdown, evening the score at 7-7. The first quarter would conclude without any further scoring. Early in the second, Detroit finished off a drive with Stafford finding tight end Joseph Fauria for a 5-yard score to give Detroit the 14-7 lead. Later in the second, after a few missed opportunities by both teams, Redskins running back Alfred Morris took off for a 30-yard score, evening the score at 14-14 late in the second. Washington's much-maligned defense, however, could not hold it and Detroit retook the lead before halftime thanks to a David Akers 32-yard field goal, giving Detroit a 17-14 edge and halfway to its first win ever in Washington. Early in the third, Washington was able to equalize with John Potter making his first career field goal from 43 yards out.Both teams failed to score again, and the teams went into the final quarter tied at 17. Early in the fourth, Detroit took the lead again, this time by way of Akers hitting a 28-yard field goal, giving Detroit a 20-17 lead. On Washington's ensuing possession, it appeared as if Washington took the lead, as Robert Griffin III found wide receiver Aldrick Robinson for a 57-yard score and an apparent 24-20 lead. However, upon video replay, it showed Robinson was bobbling the ball as he fell to the ground, thus the apparent pass was ruled incomplete, and Washington could not score again, punting. Detroit marched down the field and all but sealed the deal, as Stafford connected with superstar Calvin Johnson with just under four minutes remaining in the game. Washington didn't give up, however, and John Potter connected from 21 yards out to cut the lead to 27-20. However, after not recovering the onside kick, Washington needed to stop Detroit. They did this, and got the ball back with just under 50 seconds remaining. Washington got to midfield, but Griffin's hail mary pass was off the mark, and Washington lost once again. With the loss. Washington fell to 0-3 for the first time since 2001, and also lost to the Detroit Lions for the third straight time, having not beaten them since 2008 when they didn't even manage to win a single game. However, Washington lost to Detroit at home for the first time since 1935, when they were still the Boston Redskins. They had never, prior to this day, lost to Detroit in Washington or Landover.",
+            "question": "how many yards did Akers lead with?",
+            "answers": [
+                "32"
+            ],
+            "response": "According to the text, David Akers made two field goals:\n\n1",
+            "filtered_response": "According to the text, David Akers made two field goals:\n\n1",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "6f4b2e12df48db45650914f41800ea1b871084d91c232febd15a5d78fefd40f2",
+            "prompt_hash": "78074472fb517c95f8af394e7d2d9eb78a6b8fa309b5cf15ba5f97d227ad0bf1",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 44,
+            "passage": "Coming off their road loss to Green Bay, Washington returned home for a duel at FedExField with the Detroit Lions, matching up with them for the first time since 2010, but the first time in DC since 2007. After teams exchanged punts in the first, Washington struck first when Lions quarterback Matthew Stafford was intercepted by Redskins cornerback DeAngelo Hall who returned the interception 9 yards for a 7-0 Washington lead.Detroit responded right away, however, as running back Joique Bell broke numerous tackles on his way to a 12-yard touchdown, evening the score at 7-7. The first quarter would conclude without any further scoring. Early in the second, Detroit finished off a drive with Stafford finding tight end Joseph Fauria for a 5-yard score to give Detroit the 14-7 lead. Later in the second, after a few missed opportunities by both teams, Redskins running back Alfred Morris took off for a 30-yard score, evening the score at 14-14 late in the second. Washington's much-maligned defense, however, could not hold it and Detroit retook the lead before halftime thanks to a David Akers 32-yard field goal, giving Detroit a 17-14 edge and halfway to its first win ever in Washington. Early in the third, Washington was able to equalize with John Potter making his first career field goal from 43 yards out.Both teams failed to score again, and the teams went into the final quarter tied at 17. Early in the fourth, Detroit took the lead again, this time by way of Akers hitting a 28-yard field goal, giving Detroit a 20-17 lead. On Washington's ensuing possession, it appeared as if Washington took the lead, as Robert Griffin III found wide receiver Aldrick Robinson for a 57-yard score and an apparent 24-20 lead. However, upon video replay, it showed Robinson was bobbling the ball as he fell to the ground, thus the apparent pass was ruled incomplete, and Washington could not score again, punting. Detroit marched down the field and all but sealed the deal, as Stafford connected with superstar Calvin Johnson with just under four minutes remaining in the game. Washington didn't give up, however, and John Potter connected from 21 yards out to cut the lead to 27-20. However, after not recovering the onside kick, Washington needed to stop Detroit. They did this, and got the ball back with just under 50 seconds remaining. Washington got to midfield, but Griffin's hail mary pass was off the mark, and Washington lost once again. With the loss. Washington fell to 0-3 for the first time since 2001, and also lost to the Detroit Lions for the third straight time, having not beaten them since 2008 when they didn't even manage to win a single game. However, Washington lost to Detroit at home for the first time since 1935, when they were still the Boston Redskins. They had never, prior to this day, lost to Detroit in Washington or Landover.",
+            "question": "how many yards did Potter make?",
+            "answers": [
+                "43",
+                "64"
+            ],
+            "response": "According to the text, John Potter made two field goals:\n\n1",
+            "filtered_response": "According to the text, John Potter made two field goals:\n\n1",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "0964c4e835e6348126726be2227906b9bc6eaaa2aacdc60bab51e468371fb6ab",
+            "prompt_hash": "b7827104a9f198f018e03cf843a5ea9aecefbb9a2910921631d3dd67494e5d8d",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 45,
+            "passage": "Coming off their road loss to Green Bay, Washington returned home for a duel at FedExField with the Detroit Lions, matching up with them for the first time since 2010, but the first time in DC since 2007. After teams exchanged punts in the first, Washington struck first when Lions quarterback Matthew Stafford was intercepted by Redskins cornerback DeAngelo Hall who returned the interception 9 yards for a 7-0 Washington lead.Detroit responded right away, however, as running back Joique Bell broke numerous tackles on his way to a 12-yard touchdown, evening the score at 7-7. The first quarter would conclude without any further scoring. Early in the second, Detroit finished off a drive with Stafford finding tight end Joseph Fauria for a 5-yard score to give Detroit the 14-7 lead. Later in the second, after a few missed opportunities by both teams, Redskins running back Alfred Morris took off for a 30-yard score, evening the score at 14-14 late in the second. Washington's much-maligned defense, however, could not hold it and Detroit retook the lead before halftime thanks to a David Akers 32-yard field goal, giving Detroit a 17-14 edge and halfway to its first win ever in Washington. Early in the third, Washington was able to equalize with John Potter making his first career field goal from 43 yards out.Both teams failed to score again, and the teams went into the final quarter tied at 17. Early in the fourth, Detroit took the lead again, this time by way of Akers hitting a 28-yard field goal, giving Detroit a 20-17 lead. On Washington's ensuing possession, it appeared as if Washington took the lead, as Robert Griffin III found wide receiver Aldrick Robinson for a 57-yard score and an apparent 24-20 lead. However, upon video replay, it showed Robinson was bobbling the ball as he fell to the ground, thus the apparent pass was ruled incomplete, and Washington could not score again, punting. Detroit marched down the field and all but sealed the deal, as Stafford connected with superstar Calvin Johnson with just under four minutes remaining in the game. Washington didn't give up, however, and John Potter connected from 21 yards out to cut the lead to 27-20. However, after not recovering the onside kick, Washington needed to stop Detroit. They did this, and got the ball back with just under 50 seconds remaining. Washington got to midfield, but Griffin's hail mary pass was off the mark, and Washington lost once again. With the loss. Washington fell to 0-3 for the first time since 2001, and also lost to the Detroit Lions for the third straight time, having not beaten them since 2008 when they didn't even manage to win a single game. However, Washington lost to Detroit at home for the first time since 1935, when they were still the Boston Redskins. They had never, prior to this day, lost to Detroit in Washington or Landover.",
+            "question": "how many yards did akers hit?",
+            "answers": [
+                "28",
+                "60"
+            ],
+            "response": "According to the text, David Akers hit two field goals:\n\n* A 32-yard field goal before halftime\n* A 28-yard field goal early in the fourth quarter\n\nSo, the total number of yards his field goals covered is: 32 + 28 = 60 yards",
+            "filtered_response": "According to the text, David Akers hit two field goals:\n\n* A 32-yard field goal before halftime\n* A 28-yard field goal early in the fourth quarter\n\nSo, the total number of yards his field goals covered is: 32 + 28 = 60 yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0.07,
+            "doc_hash": "9873d9f4aec7c4eb95dedcaeb41d79592bada8aff7acc182db43de3df93c6d34",
+            "prompt_hash": "47a34005872ca800e9122fba06ef4751a618c714b92c5fe985c9a3493fb9e77b",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 46,
+            "passage": "Coming off their road loss to Green Bay, Washington returned home for a duel at FedExField with the Detroit Lions, matching up with them for the first time since 2010, but the first time in DC since 2007. After teams exchanged punts in the first, Washington struck first when Lions quarterback Matthew Stafford was intercepted by Redskins cornerback DeAngelo Hall who returned the interception 9 yards for a 7-0 Washington lead.Detroit responded right away, however, as running back Joique Bell broke numerous tackles on his way to a 12-yard touchdown, evening the score at 7-7. The first quarter would conclude without any further scoring. Early in the second, Detroit finished off a drive with Stafford finding tight end Joseph Fauria for a 5-yard score to give Detroit the 14-7 lead. Later in the second, after a few missed opportunities by both teams, Redskins running back Alfred Morris took off for a 30-yard score, evening the score at 14-14 late in the second. Washington's much-maligned defense, however, could not hold it and Detroit retook the lead before halftime thanks to a David Akers 32-yard field goal, giving Detroit a 17-14 edge and halfway to its first win ever in Washington. Early in the third, Washington was able to equalize with John Potter making his first career field goal from 43 yards out.Both teams failed to score again, and the teams went into the final quarter tied at 17. Early in the fourth, Detroit took the lead again, this time by way of Akers hitting a 28-yard field goal, giving Detroit a 20-17 lead. On Washington's ensuing possession, it appeared as if Washington took the lead, as Robert Griffin III found wide receiver Aldrick Robinson for a 57-yard score and an apparent 24-20 lead. However, upon video replay, it showed Robinson was bobbling the ball as he fell to the ground, thus the apparent pass was ruled incomplete, and Washington could not score again, punting. Detroit marched down the field and all but sealed the deal, as Stafford connected with superstar Calvin Johnson with just under four minutes remaining in the game. Washington didn't give up, however, and John Potter connected from 21 yards out to cut the lead to 27-20. However, after not recovering the onside kick, Washington needed to stop Detroit. They did this, and got the ball back with just under 50 seconds remaining. Washington got to midfield, but Griffin's hail mary pass was off the mark, and Washington lost once again. With the loss. Washington fell to 0-3 for the first time since 2001, and also lost to the Detroit Lions for the third straight time, having not beaten them since 2008 when they didn't even manage to win a single game. However, Washington lost to Detroit at home for the first time since 1935, when they were still the Boston Redskins. They had never, prior to this day, lost to Detroit in Washington or Landover.",
+            "question": "how many yards did Robinson score?",
+            "answers": [
+                "57",
+                "0"
+            ],
+            "response": "According to the text, Aldrick Robinson's pass was ruled incomplete, so he didn't score any yards",
+            "filtered_response": "According to the text, Aldrick Robinson's pass was ruled incomplete, so he didn't score any yards",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "a7c52319e0556ae62f217f9db66a5d5c12795293db4a19ee22aff7c0afe73125",
+            "prompt_hash": "9461b3ab5939d1e2b802142b26d27bfabef66d9546772b18082caa5cf54509eb",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 47,
+            "passage": "Coming off their road loss to Green Bay, Washington returned home for a duel at FedExField with the Detroit Lions, matching up with them for the first time since 2010, but the first time in DC since 2007. After teams exchanged punts in the first, Washington struck first when Lions quarterback Matthew Stafford was intercepted by Redskins cornerback DeAngelo Hall who returned the interception 9 yards for a 7-0 Washington lead.Detroit responded right away, however, as running back Joique Bell broke numerous tackles on his way to a 12-yard touchdown, evening the score at 7-7. The first quarter would conclude without any further scoring. Early in the second, Detroit finished off a drive with Stafford finding tight end Joseph Fauria for a 5-yard score to give Detroit the 14-7 lead. Later in the second, after a few missed opportunities by both teams, Redskins running back Alfred Morris took off for a 30-yard score, evening the score at 14-14 late in the second. Washington's much-maligned defense, however, could not hold it and Detroit retook the lead before halftime thanks to a David Akers 32-yard field goal, giving Detroit a 17-14 edge and halfway to its first win ever in Washington. Early in the third, Washington was able to equalize with John Potter making his first career field goal from 43 yards out.Both teams failed to score again, and the teams went into the final quarter tied at 17. Early in the fourth, Detroit took the lead again, this time by way of Akers hitting a 28-yard field goal, giving Detroit a 20-17 lead. On Washington's ensuing possession, it appeared as if Washington took the lead, as Robert Griffin III found wide receiver Aldrick Robinson for a 57-yard score and an apparent 24-20 lead. However, upon video replay, it showed Robinson was bobbling the ball as he fell to the ground, thus the apparent pass was ruled incomplete, and Washington could not score again, punting. Detroit marched down the field and all but sealed the deal, as Stafford connected with superstar Calvin Johnson with just under four minutes remaining in the game. Washington didn't give up, however, and John Potter connected from 21 yards out to cut the lead to 27-20. However, after not recovering the onside kick, Washington needed to stop Detroit. They did this, and got the ball back with just under 50 seconds remaining. Washington got to midfield, but Griffin's hail mary pass was off the mark, and Washington lost once again. With the loss. Washington fell to 0-3 for the first time since 2001, and also lost to the Detroit Lions for the third straight time, having not beaten them since 2008 when they didn't even manage to win a single game. However, Washington lost to Detroit at home for the first time since 1935, when they were still the Boston Redskins. They had never, prior to this day, lost to Detroit in Washington or Landover.",
+            "question": "Which team did the Packers win in the prior weeks game?",
+            "answers": [
+                "Washington",
+                "Redskins"
+            ],
+            "response": "The question is trying to trick me! The text doesn't mention the Packers at all",
+            "filtered_response": "The question is trying to trick me! The text doesn't mention the Packers at all",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "e0208ae679287c5032d3156be641554958a5752de0ecceaf7464e147aa487f2b",
+            "prompt_hash": "d5b309b2a6e08b579daf4afb4837cc4a64535728d7077ca4d400ac5b2e134b45",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 48,
+            "passage": "Coming off their road loss to Green Bay, Washington returned home for a duel at FedExField with the Detroit Lions, matching up with them for the first time since 2010, but the first time in DC since 2007. After teams exchanged punts in the first, Washington struck first when Lions quarterback Matthew Stafford was intercepted by Redskins cornerback DeAngelo Hall who returned the interception 9 yards for a 7-0 Washington lead.Detroit responded right away, however, as running back Joique Bell broke numerous tackles on his way to a 12-yard touchdown, evening the score at 7-7. The first quarter would conclude without any further scoring. Early in the second, Detroit finished off a drive with Stafford finding tight end Joseph Fauria for a 5-yard score to give Detroit the 14-7 lead. Later in the second, after a few missed opportunities by both teams, Redskins running back Alfred Morris took off for a 30-yard score, evening the score at 14-14 late in the second. Washington's much-maligned defense, however, could not hold it and Detroit retook the lead before halftime thanks to a David Akers 32-yard field goal, giving Detroit a 17-14 edge and halfway to its first win ever in Washington. Early in the third, Washington was able to equalize with John Potter making his first career field goal from 43 yards out.Both teams failed to score again, and the teams went into the final quarter tied at 17. Early in the fourth, Detroit took the lead again, this time by way of Akers hitting a 28-yard field goal, giving Detroit a 20-17 lead. On Washington's ensuing possession, it appeared as if Washington took the lead, as Robert Griffin III found wide receiver Aldrick Robinson for a 57-yard score and an apparent 24-20 lead. However, upon video replay, it showed Robinson was bobbling the ball as he fell to the ground, thus the apparent pass was ruled incomplete, and Washington could not score again, punting. Detroit marched down the field and all but sealed the deal, as Stafford connected with superstar Calvin Johnson with just under four minutes remaining in the game. Washington didn't give up, however, and John Potter connected from 21 yards out to cut the lead to 27-20. However, after not recovering the onside kick, Washington needed to stop Detroit. They did this, and got the ball back with just under 50 seconds remaining. Washington got to midfield, but Griffin's hail mary pass was off the mark, and Washington lost once again. With the loss. Washington fell to 0-3 for the first time since 2001, and also lost to the Detroit Lions for the third straight time, having not beaten them since 2008 when they didn't even manage to win a single game. However, Washington lost to Detroit at home for the first time since 1935, when they were still the Boston Redskins. They had never, prior to this day, lost to Detroit in Washington or Landover.",
+            "question": "How many total field goals were kicked in the game?",
+            "answers": [
+                "4",
+                "3"
+            ],
+            "response": "According to the text, there were three field goals kicked in the game:\n\n1",
+            "filtered_response": "According to the text, there were three field goals kicked in the game:\n\n1",
+            "filter": "none",
+            "em": 0,
+            "f1": 0,
+            "doc_hash": "90c9dd3b99f4cec997e19b8d38a02b0550f115a1c755c86fa1a6cb9e8c2ab456",
+            "prompt_hash": "542b460f8fba82a5d426f87413774a039457338d23230fcc823b8f2f7f9cb4a3",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        },
+        {
+            "doc_id": 49,
+            "passage": "Coming off their road loss to Green Bay, Washington returned home for a duel at FedExField with the Detroit Lions, matching up with them for the first time since 2010, but the first time in DC since 2007. After teams exchanged punts in the first, Washington struck first when Lions quarterback Matthew Stafford was intercepted by Redskins cornerback DeAngelo Hall who returned the interception 9 yards for a 7-0 Washington lead.Detroit responded right away, however, as running back Joique Bell broke numerous tackles on his way to a 12-yard touchdown, evening the score at 7-7. The first quarter would conclude without any further scoring. Early in the second, Detroit finished off a drive with Stafford finding tight end Joseph Fauria for a 5-yard score to give Detroit the 14-7 lead. Later in the second, after a few missed opportunities by both teams, Redskins running back Alfred Morris took off for a 30-yard score, evening the score at 14-14 late in the second. Washington's much-maligned defense, however, could not hold it and Detroit retook the lead before halftime thanks to a David Akers 32-yard field goal, giving Detroit a 17-14 edge and halfway to its first win ever in Washington. Early in the third, Washington was able to equalize with John Potter making his first career field goal from 43 yards out.Both teams failed to score again, and the teams went into the final quarter tied at 17. Early in the fourth, Detroit took the lead again, this time by way of Akers hitting a 28-yard field goal, giving Detroit a 20-17 lead. On Washington's ensuing possession, it appeared as if Washington took the lead, as Robert Griffin III found wide receiver Aldrick Robinson for a 57-yard score and an apparent 24-20 lead. However, upon video replay, it showed Robinson was bobbling the ball as he fell to the ground, thus the apparent pass was ruled incomplete, and Washington could not score again, punting. Detroit marched down the field and all but sealed the deal, as Stafford connected with superstar Calvin Johnson with just under four minutes remaining in the game. Washington didn't give up, however, and John Potter connected from 21 yards out to cut the lead to 27-20. However, after not recovering the onside kick, Washington needed to stop Detroit. They did this, and got the ball back with just under 50 seconds remaining. Washington got to midfield, but Griffin's hail mary pass was off the mark, and Washington lost once again. With the loss. Washington fell to 0-3 for the first time since 2001, and also lost to the Detroit Lions for the third straight time, having not beaten them since 2008 when they didn't even manage to win a single game. However, Washington lost to Detroit at home for the first time since 1935, when they were still the Boston Redskins. They had never, prior to this day, lost to Detroit in Washington or Landover.",
+            "question": "Which player scored the final touchdown of the game?",
+            "answers": [
+                "Calvin Johnson",
+                "John Potter"
+            ],
+            "response": "Calvin Johnson",
+            "filtered_response": "Calvin Johnson",
+            "filter": "none",
+            "em": 1.0,
+            "f1": 1.0,
+            "doc_hash": "616b4d70c5d0a3c7d41cff13ee23fbb51906addb45532b8482cc118deaeb659b",
+            "prompt_hash": "bedc312710a4bf042f23110e8d8308a2b5732fba0987815493bfd3bb7cd7804c",
+            "target_hash": "94e76ab5fa2b99c585afb5224d2a88b25412da36c058475c2e3894993736cb6e"
+        }
+    ]
+}
