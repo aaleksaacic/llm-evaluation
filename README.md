@@ -4,12 +4,11 @@ A Python project for evaluating Ollama language models hosted on a remote machin
 
 ## What Was Done
 
-- Implemented an interactive CLI (`src/cli/terminal.py`, `src/main.py`) to fetch models installed on a remote Ollama instance via an ngrok tunnel (`src/evaluation/config.py`, `src/evaluation/models.py`), select a benchmark (`gsm8k`, `drop`, `triviaqa`), configure `num_fewshot` and `limit`, and run evaluations via `lm-eval` (`local-chat-completions`).
-- Built benchmark-specific parsers (`src/evaluation/evaluation.py`) to store `raw.json`, `evaluation.json`, and `samples.json` per run under `evaluations/`.
-- Added unit tests (`tests/test_evaluation.py`, `tests/test_ollama_models.py`) covering model parsing, API listing, and evaluation/sample parsing.
-- Evaluated four models (`apriel:latest`, `glm-4.7-flash:latest`, `llama3:latest`, `qwen3.5:9b`) across `gsm8k`, `drop`, and `triviaqa` (5-shot, 30 samples each).
+- Implemented an interactive CLI (`src/cli/terminal.py`, `src/main.py`) to fetch models installed on a remote Ollama instance via an ngrok tunnel (`src/evaluation/config.py`, `src/evaluation/models.py`), select a benchmark (`coqa`, `drop`, `triviaqa`), configure `num_fewshot` and `limit`, and run evaluations via `lm-eval` (`local-chat-completions`).
+- Built benchmark-specific parsers (`src/evaluation/parser.py`) to store `raw.json`, `evaluation.json`, and `samples.json` per run under `evaluations/`.
+- Added unit tests (`tests/test_evaluation.py`, `tests/test_ollama_models.py`, `tests/test_parsers.py`) covering model parsing, API listing, and evaluation/sample parsing.
+- Evaluated four models (`apriel:latest`, `glm-4.7-flash:latest`, `llama3:latest`, `qwen3.5:9b`) across `coqa`, `drop`, and `triviaqa`
 - Created an analysis notebook (`notebooks/01_evaluation.ipynb`) that aggregates all runs into `output/evaluations.csv` and generates summary charts in `output/charts/`.
-- Compiled a Serbian evaluation report in `reports/report_srb.md`.
 
 ## Setup and Running
 
@@ -41,38 +40,18 @@ NGROK_PASSWORD=your_password
 python -m src.main
 ```
 
-4. Run the test suite:
-
-```bash
-pytest
-```
-
 ## Project Structure
 
 ```text
 llm-evaluation/
-├── evaluations/
-│   ├── apriel_latest/
-│   ├── glm-4.7-flash_latest/
-│   ├── llama3_latest/
-│   └── qwen3.5_9b/
-│       └── <timestamp>/
-│           ├── evaluation.json
+├── evaluations/              
+│   └── <model_name>/
+│       └── <benchmark>/
 │           ├── raw.json
+│           ├── evaluation.json
 │           └── samples.json
-├── notebooks/
-│   └── 01_evaluation.ipynb
-├── output/
-│   ├── charts/
-│   │   ├── accuracy.png
-│   │   ├── accuracy_time.png
-│   │   ├── empty_responses.png
-│   │   ├── exact_match.png
-│   │   ├── f1.png
-│   │   └── time.png
-│   └── evaluations.csv
-├── reports/
-│   └── izvjestaj_evaluacije.md
+├── notebooks/              
+├── output/                   
 ├── src/
 │   ├── cli/
 │   │   ├── __init__.py
@@ -81,13 +60,15 @@ llm-evaluation/
 │   │   ├── __init__.py
 │   │   ├── config.py
 │   │   ├── evaluation.py
-│   │   └── models.py
+│   │   ├── models.py
+│   │   └── parser.py
 │   ├── __init__.py
 │   └── main.py
 ├── tests/
 │   ├── __init__.py
 │   ├── test_evaluation.py
-│   └── test_ollama_models.py
+│   ├── test_ollama_models.py
+│   └── test_parsers.py
 ├── .gitignore
 ├── README.md
 └── requirements.txt
