@@ -13,7 +13,6 @@ class ModelDetails:
     parameter_size    : str
     quantization_level: str 
 
-
     @staticmethod
     def from_json(json: Dict) -> "ModelDetails":
         return ModelDetails(
@@ -25,7 +24,6 @@ class ModelDetails:
             quantization_level=json["quantization_level"],
         )
 
-
     def to_json(self) -> Dict:
         return {
             "parent_model"      : self.parent_model,
@@ -35,7 +33,6 @@ class ModelDetails:
             "parameter_size"    : self.parameter_size,
             "quantization_level": self.quantization_level
         }
-
 
     def __str__(self) -> str:
         return (
@@ -57,7 +54,6 @@ class OllamaModel:
     digest     : str
     details    : ModelDetails
 
-
     @staticmethod
     def from_json(json: Dict) -> "OllamaModel":
         return OllamaModel(
@@ -69,7 +65,6 @@ class OllamaModel:
             details=ModelDetails.from_json(json["details"])
         ) 
 
-
     def to_json(self) -> Dict:
         return {
             "name"       : self.name,
@@ -79,7 +74,6 @@ class OllamaModel:
             "digest"     : self.digest,
             "details"    : self.details.to_json()
         }
-
 
     def __str__(self) -> str:
         size_gb = self.size / (1024 ** 3)

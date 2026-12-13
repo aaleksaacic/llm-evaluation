@@ -18,7 +18,6 @@ class TerminalUI:
     def __init__(self):
         pass
 
-    
     def _select_model(self, models: List[OllamaModel]):
         choices = [
             questionary.Choice(
@@ -34,14 +33,12 @@ class TerminalUI:
             style=STYLE
         ).ask()
 
-
     def _select_benchmark(self, benchmarks: List[str]):
         return questionary.select(
             "Izaberi benchmark:",
             choices=benchmarks,
             style=STYLE
         ).ask()
-
 
     def _enter_parameters(self) -> Dict:
         fewshot = questionary.text(
@@ -73,7 +70,6 @@ class TerminalUI:
             "limit": int(limit)
         }        
 
-
     def _confirm_evaluation(
         self,
         model: OllamaModel,
@@ -92,7 +88,6 @@ class TerminalUI:
             default=True,
             style=STYLE
         ).ask()
-
 
     def run(self, models: List[OllamaModel], benchmarks: List[str]):
         model = self._select_model(models)
