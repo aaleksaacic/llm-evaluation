@@ -1,0 +1,31 @@
+{
+    "model": {
+        "name": "llama3:latest",
+        "model": "llama3:latest",
+        "modified_at": "2026-04-07T16:08:58.938452956+02:00",
+        "size": 4661224676,
+        "digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+        "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "llama",
+            "families": [
+                "llama"
+            ],
+            "parameter_size": "8.0B",
+            "quantization_level": "Q4_0"
+        }
+    },
+    "benchmark": "coqa",
+    "benchmark_version": 3.0,
+    "num_fewshot": 0,
+    "samples": 50,
+    "original_samples": 500,
+    "effective_samples": 50,
+    "runtime": 157.64661439999327,
+    "time_per_sample": 3.1529322879998656,
+    "em": 0.13,
+    "em_stderr": 0.04696937777935314,
+    "f1": 0.2599332225075124,
+    "f1_stderr": 0.0515442193492248
+}
