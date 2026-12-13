@@ -32,6 +32,14 @@ def _evaluate(model: OllamaModel, benchmark: str, num_fewshot: int=0, limit: int
     )
 
 
+def _strip_headers(data):
+    if isinstance(data, dict):
+        return {k: _strip_headers(v) for k, v in data.items() if k != "header"}
+    if isinstance(data, list):
+        return [_strip_headers(v) for v in data]
+    return data
+
+
 def _save_results(model: OllamaModel, raw_result: Dict, evaluation: Dict, samples: Dict, benchmark: str, output_dir: str="evaluations"):
     model_name = model.name 
     model_name = model_name.replace(":", "_").replace("/", "_")
@@ -41,7 +49,7 @@ def _save_results(model: OllamaModel, raw_result: Dict, evaluation: Dict, sample
 
     with open(output_path / "raw.json", "w", encoding="utf-8") as file:
         json.dump(
-            raw_result,
+            _strip_headers(raw_result),
             file,
             indent=4,
             ensure_ascii=False,
