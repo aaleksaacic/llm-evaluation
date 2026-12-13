@@ -17,10 +17,13 @@
         }
     },
     "benchmark": "triviaqa",
+    "benchmark_version": 3.0,
     "num_fewshot": 5,
-    "samples": 30,
-    "runtime": 120.40107659998466,
-    "time_per_sample": 4.013369219999489,
-    "exact_match,remove_whitespace": 0.3333333333333333,
-    "exact_match_stderr,remove_whitespace": 0.08753762190648169
+    "original_samples": 17944,
+    "effective_samples": 50,
+    "samples": 50,
+    "runtime": 51.36850520000007,
+    "time_per_sample": 1.0273701040000014,
+    "exact_match": 0.34,
+    "exact_match_stderr": 0.0676726816132972
 }
