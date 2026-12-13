@@ -1,0 +1,31 @@
+{
+    "model": {
+        "name": "apriel:latest",
+        "model": "apriel:latest",
+        "modified_at": "2026-04-01T15:53:09.010118152+02:00",
+        "size": 8785479114,
+        "digest": "5954a0e504100c845ea0dbe2939612782e8025357c6735454290512331066aea",
+        "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "llama",
+            "families": [
+                "llama"
+            ],
+            "parameter_size": "14.4B",
+            "quantization_level": "Q4_K_M"
+        }
+    },
+    "benchmark": "coqa",
+    "benchmark_version": 3.0,
+    "num_fewshot": 0,
+    "samples": 50,
+    "original_samples": 500,
+    "effective_samples": 50,
+    "runtime": 373.4885007999983,
+    "time_per_sample": 7.469770015999966,
+    "em": 0.6583333333333333,
+    "em_stderr": 0.059773286717300915,
+    "f1": 0.7703538764446692,
+    "f1_stderr": 0.04890620551759678
+}
