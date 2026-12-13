@@ -3,9 +3,9 @@
         "triviaqa": {
             "name": "triviaqa",
             "alias": "triviaqa",
-            "sample_len": 30,
-            "exact_match,remove_whitespace": 0.6,
-            "exact_match_stderr,remove_whitespace": 0.09097176522946843
+            "sample_len": 50,
+            "exact_match,remove_whitespace": 0.0,
+            "exact_match_stderr,remove_whitespace": 0.0
         }
     },
     "group_subtasks": {},
@@ -73,7 +73,7 @@
             "doc_to_decontamination_query": "question",
             "metadata": {
                 "version": 3.0,
-                "model": "llama3:latest",
+                "model": "qwen3.5:9b",
                 "base_url": "https://maryland-empirical-willa.ngrok-free.dev/v1/chat/completions",
                 "num_concurrent": 1,
                 "header": {
@@ -81,7 +81,7 @@
                 },
                 "verbose": true,
                 "max_gen_toks": 2048,
-                "config_source": "C:\\Users\\acica\\OneDrive\\Desktop\\Fakultet\\Cetvrta Godina\\BP\\Zadatak3\\llm-evaluation\\.venv\\lib\\site-packages\\lm_eval\\tasks\\triviaqa\\default.yaml"
+                "config_source": "C:\\Users\\Korisnik\\Desktop\\Fakultet\\Cetvrta Godina\\BP\\Zadatak3\\llm-evaluation\\.venv\\Lib\\site-packages\\lm_eval\\tasks\\triviaqa\\default.yaml"
             }
         }
     },
@@ -99,7 +99,7 @@
     "n-samples": {
         "triviaqa": {
             "original": 17944,
-            "effective": 30
+            "effective": 50
         }
     },
     "samples": {
@@ -159,11 +159,11 @@
                 ],
                 "resps": [
                     [
-                        "Ross Bagdasarian Sr"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Ross Bagdasarian Sr"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -240,11 +240,11 @@
                 ],
                 "resps": [
                     [
-                        "By Jeeves"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "By Jeeves"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -322,11 +322,11 @@
                 ],
                 "resps": [
                     [
-                        "Henry Campbell-Bannerman"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Henry Campbell-Bannerman"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -335,7 +335,7 @@
                 "doc_hash": "c1ee765a50d586ce2525858a1314ffe814469e33fb6aca74ad3fcf34d79bc793",
                 "prompt_hash": "66f2fbe7489ee69413473ed11e922de26aa5ff80a8659cb50f75c75b1a111eeb",
                 "target_hash": "b2224e944b7245e4e65498d616a87969c8880858d2238650f1c332ef5695d34a",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 3,
@@ -428,11 +428,11 @@
                 ],
                 "resps": [
                     [
-                        "Peter Frampton and Humble Pie (Frampton was the lead vocalist on this track)"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Peter Frampton and Humble Pie (Frampton was the lead vocalist on this track)"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -619,11 +619,11 @@
                 ],
                 "resps": [
                     [
-                        "Tuberculosis"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Tuberculosis"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -728,11 +728,11 @@
                 ],
                 "resps": [
                     [
-                        "All Time High (from Octopussy"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "All Time High (from Octopussy"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -879,11 +879,11 @@
                 ],
                 "resps": [
                     [
-                        "Utah"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Utah"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -892,7 +892,7 @@
                 "doc_hash": "c6bc8b585d7490b607ae8e2c40a295676c3cc132decf709cf12ea229a50645ff",
                 "prompt_hash": "e92504ec0a6db071f38ce0c69e03f4f4d48b379b035b938a30f31b591667b4c1",
                 "target_hash": "3d51c1ea0be02af399617e68fa82a09ba26fd9949b0776ae0a21d47fffdc95e1",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 7,
@@ -973,11 +973,11 @@
                 ],
                 "resps": [
                     [
-                        "Marilyn Monroe"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Marilyn Monroe"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -1046,11 +1046,11 @@
                 ],
                 "resps": [
                     [
-                        "Nikkei"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Nikkei"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -1059,7 +1059,7 @@
                 "doc_hash": "8e8585848e106d50c34dafc72b15732fab34e81f4e142c079a30fa1eb09a074f",
                 "prompt_hash": "fcf4bf3ff47d745b9d35fa8d86dfe270ea41959c9661db5175fee149207b72d2",
                 "target_hash": "83def60e4690c4a903d31db8c0e39323d87813ba1d7273f465afaa4dde8087e0",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 9,
@@ -1150,11 +1150,11 @@
                 ],
                 "resps": [
                     [
-                        "Moonwalk"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Moonwalk"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -1163,7 +1163,7 @@
                 "doc_hash": "fdc20c005ddf49c5b105f94711b47276d28fda2019a692c56280e16502bbb2b1",
                 "prompt_hash": "40d033621a7043b69e65eb7c5fc66c6c55aad70eb373fdd60fa33006e36edf40",
                 "target_hash": "d410c7538fe2c9f01ac7b57fe4c144252521d0703f6de49c3828d5c234cb4d4e",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 10,
@@ -1251,11 +1251,11 @@
                 ],
                 "resps": [
                     [
-                        "1950s"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "1950s"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -1321,11 +1321,11 @@
                 ],
                 "resps": [
                     [
-                        "1936"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "1936"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -1468,11 +1468,11 @@
                 ],
                 "resps": [
                     [
-                        "Kilimanjaro"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Kilimanjaro"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -1481,7 +1481,7 @@
                 "doc_hash": "3ab0952d4f72b032b8335242bee5921307e9e59a78d34d65cf698eb2c16c144c",
                 "prompt_hash": "321b24b6eeeaf98633c21ad680aad1f5a5837e6045cb2a6e5d1c1fc6a6288602",
                 "target_hash": "2e832ff402e5a1d5a4cf324998d78d4002c1b992a2543644f7cbf6c0d6618e9f",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 13,
@@ -1577,11 +1577,11 @@
                 ],
                 "resps": [
                     [
-                        "Green"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Green"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -1590,7 +1590,7 @@
                 "doc_hash": "980253859c0df287e639b276c20cabcdd25a1b60b68bbf8834131c36b0e8f3bf",
                 "prompt_hash": "ae3568a55c8639113fe27cbaa0a8a4811bd5e2e63806af0163080ea3dcec0de5",
                 "target_hash": "0d500d0f037a7056040d9c2d89082bee47c865e982b5fbb6a61007456806ca7e",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 14,
@@ -1678,11 +1678,11 @@
                 ],
                 "resps": [
                     [
-                        "NIGER"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "NIGER"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -1691,7 +1691,7 @@
                 "doc_hash": "4d974ba310e9af5428333e898187176f86e6d74e1fc0e83ffb63fa640772f566",
                 "prompt_hash": "f6e1e30f373689bd76b118c6ba9da438966a990cb0d2570ee60f3a82ea3a46fa",
                 "target_hash": "ec6e52b9dfe769fca236da25af9543b4a3d0ac304e44cd82ed401aff2f54a6f5",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 15,
@@ -1782,11 +1782,11 @@
                 ],
                 "resps": [
                     [
-                        "Stansfield Turner"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Stansfield Turner"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -1881,11 +1881,11 @@
                 ],
                 "resps": [
                     [
-                        "My Fair Lady"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "My Fair Lady"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -1894,7 +1894,7 @@
                 "doc_hash": "3c13eb267c3f4c01c54d3ba5a12daa2b2e758ec6554498f4562d84ad0e2a46b0",
                 "prompt_hash": "59bbf5d1c5764d86c2f14854b23104017d8b75342a22fe1601fa8480ef15c40a",
                 "target_hash": "bf9ae0686e4df185204e123e1e28e79847b5e3a5d4eb36aadd3e352dd4468a37",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 17,
@@ -2118,11 +2118,11 @@
                 ],
                 "resps": [
                     [
-                        "Winston Churchill"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Winston Churchill"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -2191,11 +2191,11 @@
                 ],
                 "resps": [
                     [
-                        "Richard Marx"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Richard Marx"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -2204,7 +2204,7 @@
                 "doc_hash": "97d0dfbfce8cf3c28371e7f58b1f450266e922058202cc4b2e817b76216ee9bc",
                 "prompt_hash": "8d243f728bc6f5c2b76ba9248294f89174d4743bceb140009263f29a985cdf1c",
                 "target_hash": "3a2e475f56719062a3628d2adf775cf2ff388fb16c1b8d7e6547e202d840c7a0",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 19,
@@ -2297,11 +2297,11 @@
                 ],
                 "resps": [
                     [
-                        "John Ford"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "John Ford"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -2310,7 +2310,7 @@
                 "doc_hash": "0e8d0fbebb794008de5ba89ed8f0969f2b1abbc4faf2b938ebc8ecab9d20b220",
                 "prompt_hash": "41fe38316b1360b00d14c5d4b8bf7fde784654767462c6fcb418c633b8d165e3",
                 "target_hash": "b32dc5cac787f2100f6421830d5fc21d2131ea911ae8c2cc0fb0d7c90e4ac616",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 20,
@@ -2440,11 +2440,11 @@
                 ],
                 "resps": [
                     [
-                        "Pink Floyd"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Pink Floyd"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -2453,7 +2453,7 @@
                 "doc_hash": "6df743ce0d94803bfb004429b4b82a4ec552c459bb18073c7eb8043eeebfe083",
                 "prompt_hash": "05065e0dad82f8318335dc1a6c051397d4680255741ad523727d0dc713412b11",
                 "target_hash": "d467d8619865877a8c179ffe2636dfebed5c253d94aab7aedabd293270207558",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 21,
@@ -2513,11 +2513,11 @@
                 ],
                 "resps": [
                     [
-                        "61"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "61"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -2526,7 +2526,7 @@
                 "doc_hash": "0d1a4a80a067fc8eb3ac8584e9267a8ddf7d5262743cb0a15e73cc1783d62b2d",
                 "prompt_hash": "25ea2d1fffa6d91b752013839d0cac2c2f334de9c0f1eda66e3d94bd4463f9bd",
                 "target_hash": "e7b0f884a4ae93ac676cbeb67fc99ee2117bb21a8127467e7bf06275294b5c3b",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 22,
@@ -2647,11 +2647,11 @@
                 ],
                 "resps": [
                     [
-                        "Romania"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Romania"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -2660,7 +2660,7 @@
                 "doc_hash": "1c9844a52f37df7599017f5bea32a5955b8f1e8235e55c624cff85789b32c78a",
                 "prompt_hash": "076ec79c3b649c97097eb5a914ba129a00e54dbba7f2197c942856b7b00b2fea",
                 "target_hash": "8d83f81956aa44091cbbb4887826b5e691524ce497b58381f8820228bf95a7f9",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 23,
@@ -2717,11 +2717,11 @@
                 ],
                 "resps": [
                     [
-                        "Over the Top"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Over the Top"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -2809,11 +2809,11 @@
                 ],
                 "resps": [
                     [
-                        "Fiddler on the Roof"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Fiddler on the Roof"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -2822,7 +2822,7 @@
                 "doc_hash": "14b09416077914af756110fbec09bcdb292dc4fcc8447906a90e65152e815975",
                 "prompt_hash": "2903f890184b7243b0ae6f64a9269006b542041187072256d7ff7af47a503025",
                 "target_hash": "43c87c4bf7b596dc044fea483054b425f178d5708dca1a0bdafd3be0a699c0f2",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 25,
@@ -2897,11 +2897,11 @@
                 ],
                 "resps": [
                     [
-                        "Mutiny on the Bounty"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Mutiny on the Bounty"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -2910,7 +2910,7 @@
                 "doc_hash": "a217c1545be6bf876033a32b3c6f181d28cb1862a016a8f03797fd1cb4f22554",
                 "prompt_hash": "8c3c6099577d4bb88c84fac7358b1b947278c7bc0f0de2c8f51471a26662a52b",
                 "target_hash": "f2c7d42990d546acf2899a558f83e54a546011c4f57a02b1b87521aca883f0ed",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 26,
@@ -2986,11 +2986,11 @@
                 ],
                 "resps": [
                     [
-                        "Monroe"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Monroe"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -3061,11 +3061,11 @@
                 ],
                 "resps": [
                     [
-                        "A Boojum"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "A Boojum"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -3074,7 +3074,7 @@
                 "doc_hash": "c6b378338a6ec118b59c3037ce289ca04bb5a2d08999c074073b37451367d8dc",
                 "prompt_hash": "2ccf0febd5acdaa39384c524c8bde39681c4b373358023e48889c2622ea518de",
                 "target_hash": "a64a11189be17d1d30b26a5866bd619481ffd096a18bbade500a8b71801b0b79",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 28,
@@ -3282,11 +3282,11 @@
                 ],
                 "resps": [
                     [
-                        "Joshua"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Joshua"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -3295,7 +3295,7 @@
                 "doc_hash": "5b34f80ea4c37699e2d6e52d7f2064aecdefaae31220d9c5160dda1feec437cf",
                 "prompt_hash": "4dbbe0f3eeb04054111d2561df2f84713fd50921cfaac487e86a99235753b865",
                 "target_hash": "4269c6696a0d5fdd47bd0e98f7b2c8e8d58bec908b1a9f5e6d588512006006de",
-                "exact_match": 1.0
+                "exact_match": 0.0
             },
             {
                 "doc_id": 29,
@@ -3358,11 +3358,11 @@
                 ],
                 "resps": [
                     [
-                        "Dangerous Minds"
+                        ""
                     ]
                 ],
                 "filtered_resps": [
-                    "Dangerous Minds"
+                    ""
                 ],
                 "filter": "remove_whitespace",
                 "metrics": [
@@ -3371,14 +3371,2046 @@
                 "doc_hash": "c4e05719875ea9c4660fda25805abb3f44f16cce3e5df36c0ec62add961ee38f",
                 "prompt_hash": "97a5096ead8d2ef1c0cf383a9dd602d62045b489198dceace6ad95113a1f14a6",
                 "target_hash": "ca101d8622926b51a63e0e9348b31318f721597119695c5fe80b33b356584d35",
-                "exact_match": 1.0
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 30,
+                "doc": {
+                    "question": "What was President Gerald Ford's middle name?",
+                    "question_id": "tc_510",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Rudolph (disambiguation)",
+                            "Rudolph",
+                            "Rudolf",
+                            "Rodolph",
+                            "Rodolphe"
+                        ],
+                        "normalized_aliases": [
+                            "rudolf",
+                            "rudolph",
+                            "rodolphe",
+                            "rudolph disambiguation",
+                            "rodolph"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "rudolph",
+                        "type": "WikipediaEntity",
+                        "value": "Rudolph"
+                    }
+                },
+                "target": [
+                    "Rudolph (disambiguation)",
+                    "Rudolph",
+                    "Rudolf",
+                    "Rodolph",
+                    "Rodolphe"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: Who was the King of Egypt who was overthrown by a military coup led by Gamel Abdul Nasser in 1952??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Faruk I\"}, {\"role\": \"user\", \"content\": \"Question: Which film was based on the story The Sentinel by Arthur C Clarke??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"2001 A Space Odyssey\"}, {\"role\": \"user\", \"content\": \"Question: In which year did the South African government lift the ban on the African National Congress, the Pan Africanist Congress, the South African Communist Party and the United Democratic Front, and release Nelson Mandela from prison??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"1990\"}, {\"role\": \"user\", \"content\": \"Question: Budo is a Japanese term that describes what??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Martial arts fraud\"}, {\"role\": \"user\", \"content\": \"Question: Who tries to save the world from virtual reality in The Matrix??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Keanu Reaves\"}, {\"role\": \"user\", \"content\": \"Question: What was President Gerald Ford's middle name??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "926bcef15c0774b00ad87c2950e5554e9705861bdb12c46343cff39143768f1b",
+                "prompt_hash": "c7dbd3360605c2b91073595f067207f5bbc94b834ec8a4fd409fc63ae34e0525",
+                "target_hash": "ae5edf17a1769b826452fade64af7471acb5d8e91b94d122fb50914724a55604",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 31,
+                "doc": {
+                    "question": "Art Garfunkel trained for which profession although he didn't qualify?",
+                    "question_id": "tc_515",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Master Builder (occupation)",
+                            "Master builder (occupation)",
+                            "Registered Architect",
+                            "Architects",
+                            "Architecht",
+                            "Architect",
+                            "HOK Canada, Inc.",
+                            "Stanford Downey Architects Inc.",
+                            "Graziani + Corazza",
+                            "Architechts",
+                            "Clifford & Lawrie"
+                        ],
+                        "normalized_aliases": [
+                            "master builder occupation",
+                            "graziani corazza",
+                            "architecht",
+                            "clifford lawrie",
+                            "architechts",
+                            "architects",
+                            "registered architect",
+                            "hok canada inc",
+                            "architect",
+                            "stanford downey architects inc"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "architect",
+                        "type": "WikipediaEntity",
+                        "value": "Architect"
+                    }
+                },
+                "target": [
+                    "Master Builder (occupation)",
+                    "Master builder (occupation)",
+                    "Registered Architect",
+                    "Architects",
+                    "Architecht",
+                    "Architect",
+                    "HOK Canada, Inc.",
+                    "Stanford Downey Architects Inc.",
+                    "Graziani + Corazza",
+                    "Architechts",
+                    "Clifford & Lawrie"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: In the Bible, from what was 'Eve' created??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"ADAM'S RIB\"}, {\"role\": \"user\", \"content\": \"Question: What name was given by Rudyard Kipling in one of his stories to a mongoose??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Rikki Tikki Tavi\"}, {\"role\": \"user\", \"content\": \"Question: What nationality was painter Salvador Dali??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"The Spanish\"}, {\"role\": \"user\", \"content\": \"Question: \\\"To what was the 17th Century Lord Mayor of London Sir Thomas Bloodworth referring when he disparagingly declared \\\"\\\"A woman might piss it out\\\"\\\", before going back to bed?\\\"?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"London Fire of 1666\"}, {\"role\": \"user\", \"content\": \"Question: What name is given to the point of a planet’s orbit furthest from the sun??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Perihelion and aphelion\"}, {\"role\": \"user\", \"content\": \"Question: Art Garfunkel trained for which profession although he didn't qualify??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "b92cebbc70d021a781af7c4d0b450e16c7b9855a53905369cd40dbaa1cffe82c",
+                "prompt_hash": "60f3b596d6b3bdb7a60002d72e4f1ce35fc1ca184a0bf08b0ebe9504cb7008a8",
+                "target_hash": "a698f24afffff0e2e87d7550648600870a6b94e71c388fd91424194517fb1804",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 32,
+                "doc": {
+                    "question": "Who was the last inmate of Spandau jail in Berlin?",
+                    "question_id": "tc_517",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Hess, Rudolf",
+                            "Rudolf hess",
+                            "Rudolf W. Hess",
+                            "Rudolph Hess",
+                            "Walther Richard Rudolf Hess",
+                            "Rudolf Walter Richard Hess",
+                            "Rudolf Hess",
+                            "Rudolf Walter Richard Heß",
+                            "Rudolph Heß",
+                            "Rudolf Heß",
+                            "Rudolf Hesse"
+                        ],
+                        "normalized_aliases": [
+                            "rudolf hesse",
+                            "hess rudolf",
+                            "walther richard rudolf hess",
+                            "rudolf hess",
+                            "rudolf w hess",
+                            "rudolf walter richard heß",
+                            "rudolf walter richard hess",
+                            "rudolph heß",
+                            "rudolf heß",
+                            "rudolph hess"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "rudolf hess",
+                        "type": "WikipediaEntity",
+                        "value": "Rudolf Hess"
+                    }
+                },
+                "target": [
+                    "Hess, Rudolf",
+                    "Rudolf hess",
+                    "Rudolf W. Hess",
+                    "Rudolph Hess",
+                    "Walther Richard Rudolf Hess",
+                    "Rudolf Walter Richard Hess",
+                    "Rudolf Hess",
+                    "Rudolf Walter Richard Heß",
+                    "Rudolph Heß",
+                    "Rudolf Heß",
+                    "Rudolf Hesse"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: \\\"What German military tactic means \\\"\\\"lightning war\\\"\\\"?\\\"?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Schwerpunkt\"}, {\"role\": \"user\", \"content\": \"Question: The Albery Theatre in London was renamed in 2006 after which knighted playwright, composer, director, actor and singer, who was responsible for writing 'London Pride' amongst others??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Sir Noël Peirce Coward\"}, {\"role\": \"user\", \"content\": \"Question: Give a year in the life of painter Leonardo Da Vinci??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"1452-1519\"}, {\"role\": \"user\", \"content\": \"Question: If I'm practicing trephination, what am I boring a hole in??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Human skull\"}, {\"role\": \"user\", \"content\": \"Question: What is the Hindi greeting and salutation also used by many Westerners engaging in Indian cultural activities and philosophies??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Namaste\"}, {\"role\": \"user\", \"content\": \"Question: Who was the last inmate of Spandau jail in Berlin??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "11a0ecd7d5099caa3f496f6173c618f50cbcbb8945c185f174b282719f77985d",
+                "prompt_hash": "b2cb97b6824437685cc7b7eeed6c385f3873be5d105e01ec8be0017d727ed720",
+                "target_hash": "91db11b817db0c43c9f0e37c7fa41f16796d10390ce5aa81b235c5cc61afbae1",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 33,
+                "doc": {
+                    "question": "What was Eddie Murphy's first movie?",
+                    "question_id": "tc_518",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "48 time",
+                            "48 Hours",
+                            "forty-eight  time"
+                        ],
+                        "normalized_aliases": [
+                            "48 hours",
+                            "48 time",
+                            "forty eight time"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "48 hours",
+                        "type": "Numerical",
+                        "value": "48 Hours"
+                    }
+                },
+                "target": [
+                    "48 time",
+                    "48 Hours",
+                    "forty-eight  time"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: Bandar Seri Begawan is the capital of which Asian country??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Abode of Peace\"}, {\"role\": \"user\", \"content\": \"Question: Which Norwegian prince delivers the closing lines of Hamlet??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Fortinbras of Norway\"}, {\"role\": \"user\", \"content\": \"Question: The Boxer Rebellion was an uprising that took place in what country??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Chinese People's Republic\"}, {\"role\": \"user\", \"content\": \"Question: Which Spanish painter died in Bordeaux in April 1928??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Francisco José Goya y Lucientes\"}, {\"role\": \"user\", \"content\": \"Question: Of which planet is'Desdemona' a satellite??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Magnetosphere of Uranus\"}, {\"role\": \"user\", \"content\": \"Question: What was Eddie Murphy's first movie??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "c59757f0e7d3db06e854b827096deaed53e583bc29ed1ec0293d540c1a0fce84",
+                "prompt_hash": "6bf34b6e0e30f8a1dbf217a16d2acbc34d1947f8085ed279def05ea84cee49ca",
+                "target_hash": "76d9e1a7cecf62c0c5a2c8ffcbf7360147adf5a1438f68e0bfbb32fcae8204f0",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 34,
+                "doc": {
+                    "question": "In the 80s who wrote the novel Empire of The Sun?",
+                    "question_id": "tc_538",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "JG Ballard",
+                            "J.G. Ballard",
+                            "James Graham Ballard",
+                            "J. G. Ballard",
+                            "J.G.Ballard",
+                            "Jg ballard",
+                            "A User's Guide to the Millenium",
+                            "J G Ballard",
+                            "Ballardian",
+                            "James G. Ballard"
+                        ],
+                        "normalized_aliases": [
+                            "ballardian",
+                            "user s guide to millenium",
+                            "james g ballard",
+                            "j g ballard",
+                            "jg ballard",
+                            "james graham ballard"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "j g ballard",
+                        "type": "WikipediaEntity",
+                        "value": "J. G. Ballard"
+                    }
+                },
+                "target": [
+                    "JG Ballard",
+                    "J.G. Ballard",
+                    "James Graham Ballard",
+                    "J. G. Ballard",
+                    "J.G.Ballard",
+                    "Jg ballard",
+                    "A User's Guide to the Millenium",
+                    "J G Ballard",
+                    "Ballardian",
+                    "James G. Ballard"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: What was the name of the Queen Mother’s official residence in London until 2002? It is now the official residence of Prince Charles.?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Clarence House\"}, {\"role\": \"user\", \"content\": \"Question: Most of Georgette Heyer's romance novels were set in which period??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Regency council\"}, {\"role\": \"user\", \"content\": \"Question: Cointreau, lemon juice and which spirit make a Sidecar cocktail??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Brandy/Cognac\"}, {\"role\": \"user\", \"content\": \"Question: Which UK member of parliament resigned in June 2008 to fight the Haltemprice and Howden election on a civil liberties platform??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"David L. Davis\"}, {\"role\": \"user\", \"content\": \"Question: What was the nationality of the racing driver Jody Scheckter, who was World Champion in 1979??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"South africa\"}, {\"role\": \"user\", \"content\": \"Question: In the 80s who wrote the novel Empire of The Sun??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "3b04f53ebf6e63a5e4f4923b50f2136c45c392a41d538fef345bc8225be513e8",
+                "prompt_hash": "65a530b426fa8ac30179e10806b42a3941616788a0a67ef1364852f107c1b8ae",
+                "target_hash": "8e45618a2706920046f7f52c5635ff8a890a4fa9b638debabe65629d349e6b6f",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 35,
+                "doc": {
+                    "question": "Kagoshima international airport is in which country?",
+                    "question_id": "tc_540",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "日本國",
+                            "State of Japan",
+                            "Ja-pan",
+                            "Nihon",
+                            "Nippon",
+                            "Japang",
+                            "Modern–era Japan",
+                            "Etymology of Japan",
+                            "Japan (country)",
+                            "Republic of Japan",
+                            "Japanese financial sector",
+                            "Nihon-koku",
+                            "ISO 3166-1:JP",
+                            "日本",
+                            "Japian",
+                            "Japan",
+                            "JapaN",
+                            "The State of Japan",
+                            "Riben",
+                            "Nippon-koku",
+                            "JPN",
+                            "Jpan",
+                            "Rìběn",
+                            "日本国",
+                            "Japao",
+                            "JAPAN",
+                            "Japoa",
+                            "🗾"
+                        ],
+                        "normalized_aliases": [
+                            "nihon koku",
+                            "nihon",
+                            "japoa",
+                            "japang",
+                            "japan",
+                            "日本國",
+                            "etymology of japan",
+                            "iso 3166 1 jp",
+                            "jpan",
+                            "japan country",
+                            "riben",
+                            "rìběn",
+                            "🗾",
+                            "japanese financial sector",
+                            "japian",
+                            "nippon koku",
+                            "state of japan",
+                            "nippon",
+                            "modern–era japan",
+                            "republic of japan",
+                            "日本国",
+                            "jpn",
+                            "japao",
+                            "ja pan",
+                            "日本"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "japan",
+                        "type": "WikipediaEntity",
+                        "value": "Japan"
+                    }
+                },
+                "target": [
+                    "日本國",
+                    "State of Japan",
+                    "Ja-pan",
+                    "Nihon",
+                    "Nippon",
+                    "Japang",
+                    "Modern–era Japan",
+                    "Etymology of Japan",
+                    "Japan (country)",
+                    "Republic of Japan",
+                    "Japanese financial sector",
+                    "Nihon-koku",
+                    "ISO 3166-1:JP",
+                    "日本",
+                    "Japian",
+                    "Japan",
+                    "JapaN",
+                    "The State of Japan",
+                    "Riben",
+                    "Nippon-koku",
+                    "JPN",
+                    "Jpan",
+                    "Rìběn",
+                    "日本国",
+                    "Japao",
+                    "JAPAN",
+                    "Japoa",
+                    "🗾"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: Lombardy is part of what country??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Environment of Italy\"}, {\"role\": \"user\", \"content\": \"Question: Who was the ecclesiastical figure who founded Winchester College in 1382??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"William of Wickham\"}, {\"role\": \"user\", \"content\": \"Question: The Battle of Shiloh of 1862, also known as The Battle of Pittsburg Landing was a battle that took place during which war??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Civil War in the United States\"}, {\"role\": \"user\", \"content\": \"Question: Prohibition era gangster Al Capone was convicted of what crime on Oct 17, 1931, and subsequent sentenced to 11 years in federal prison??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Tax fraud schemes\"}, {\"role\": \"user\", \"content\": \"Question: In 1785, Blanchard and Jeffries became the first to cross the English channel using which method of transport??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Baloon\"}, {\"role\": \"user\", \"content\": \"Question: Kagoshima international airport is in which country??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "e6dbe1d1e334cbe2b1f34b641f6dc1d12a44d8e6e63281fb16674d1d0576ddb5",
+                "prompt_hash": "dfeaea7b11dcc8f614f11efc9aaff4ec5d2e74889d54b53682153c0646d940c6",
+                "target_hash": "133ced86de81d2eca8bf0c7c01a03fb90d85d37ccc86bfa1a6b6bbe4e48d2732",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 36,
+                "doc": {
+                    "question": "In which sport could the Pacers take on the Pistons?",
+                    "question_id": "tc_543",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Basketball",
+                            "Basketball gear",
+                            "Bball",
+                            "Boy's Basketball",
+                            "B Ball",
+                            "Shoot hoops",
+                            "Basketball parity worldwide",
+                            "Men's Basketball",
+                            "High school basketball",
+                            "Basketball Worldwide",
+                            "Basketball club",
+                            "B-ball",
+                            "Basket-ball",
+                            "Basketball team",
+                            "🏀",
+                            "Basketball rim",
+                            "Basketballer",
+                            "Rim (basketball)",
+                            "Basket ball",
+                            "Basketball net",
+                            "Baksetball",
+                            "Basketball player",
+                            "Basket-Ball",
+                            "A: Basketball",
+                            "Women's hoops",
+                            "Men's basketball",
+                            "BasketBall",
+                            "Basketball Parity Worldwide",
+                            "Basket Ball",
+                            "Baketball",
+                            "Basketball Player",
+                            "B ball",
+                            "Unicycle basketball"
+                        ],
+                        "normalized_aliases": [
+                            "men s basketball",
+                            "baksetball",
+                            "baketball",
+                            "boy s basketball",
+                            "basketball club",
+                            "high school basketball",
+                            "rim basketball",
+                            "basketball team",
+                            "bball",
+                            "unicycle basketball",
+                            "basketball worldwide",
+                            "shoot hoops",
+                            "b ball",
+                            "basketball",
+                            "basketball net",
+                            "women s hoops",
+                            "basketball gear",
+                            "basketballer",
+                            "basket ball",
+                            "basketball rim",
+                            "🏀",
+                            "basketball parity worldwide",
+                            "basketball player"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "basketball",
+                        "type": "WikipediaEntity",
+                        "value": "A: Basketball"
+                    }
+                },
+                "target": [
+                    "Basketball",
+                    "Basketball gear",
+                    "Bball",
+                    "Boy's Basketball",
+                    "B Ball",
+                    "Shoot hoops",
+                    "Basketball parity worldwide",
+                    "Men's Basketball",
+                    "High school basketball",
+                    "Basketball Worldwide",
+                    "Basketball club",
+                    "B-ball",
+                    "Basket-ball",
+                    "Basketball team",
+                    "🏀",
+                    "Basketball rim",
+                    "Basketballer",
+                    "Rim (basketball)",
+                    "Basket ball",
+                    "Basketball net",
+                    "Baksetball",
+                    "Basketball player",
+                    "Basket-Ball",
+                    "A: Basketball",
+                    "Women's hoops",
+                    "Men's basketball",
+                    "BasketBall",
+                    "Basketball Parity Worldwide",
+                    "Basket Ball",
+                    "Baketball",
+                    "Basketball Player",
+                    "B ball",
+                    "Unicycle basketball"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: Who won his second Oscar for the role of Raymond in Rain Man??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Dustin L Hoffman\"}, {\"role\": \"user\", \"content\": \"Question: Who has written books under the pseudonym Barbara Vine??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Baroness Rendell\"}, {\"role\": \"user\", \"content\": \"Question: What was the surname of Albert the physicist who developed the Theory of Relativity?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Albert Enstien\"}, {\"role\": \"user\", \"content\": \"Question: Michael and Bernard Weinstein were better known as which great double act??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Mike and bernie\"}, {\"role\": \"user\", \"content\": \"Question: If a dish were to be described as ' du lapin ' in a French restaurant , what animal's meat should it contain ??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"The Rabbit\"}, {\"role\": \"user\", \"content\": \"Question: In which sport could the Pacers take on the Pistons??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "e167f9f6748fa5b191bbc2ed32468a67e0c94e13e745e9af7261638958da89c6",
+                "prompt_hash": "151d36ef7906ee89b33cd8589f31600f6f299df859f805850e535f64682469c5",
+                "target_hash": "00b4f8d1e8760173ebac012d471ec0d979fa5b7240efddc8b5622352f47ca0d1",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 37,
+                "doc": {
+                    "question": "Kim Carnes' nine weeks at No 1 with Bette Davis Eyes was interrupted for one week by which song?",
+                    "question_id": "tc_559",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Stars on 45 (Single)",
+                            "Stars On 45 Medley",
+                            "Stars on 45 medley",
+                            "Stars on 45 (song)",
+                            "Stars on 45 Medley",
+                            "Medley: Intro Venus / Sugar Sugar / No Reply / I'll Be Back / Drive My Car / Do You Want to Know a Secret / We Can Work It Out / I Should Have Known Better / Nowhere Man / You're Going to Lose That Girl / Stars on 45"
+                        ],
+                        "normalized_aliases": [
+                            "stars on 45 song",
+                            "stars on 45 single",
+                            "stars on 45 medley",
+                            "medley intro venus sugar sugar no reply i ll be back drive my car do you want to know secret we can work it out i should have known better nowhere man you re going to lose that girl stars on 45"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "stars on 45 medley",
+                        "type": "WikipediaEntity",
+                        "value": "Stars on 45 medley"
+                    }
+                },
+                "target": [
+                    "Stars on 45 (Single)",
+                    "Stars On 45 Medley",
+                    "Stars on 45 medley",
+                    "Stars on 45 (song)",
+                    "Stars on 45 Medley",
+                    "Medley: Intro Venus / Sugar Sugar / No Reply / I'll Be Back / Drive My Car / Do You Want to Know a Secret / We Can Work It Out / I Should Have Known Better / Nowhere Man / You're Going to Lose That Girl / Stars on 45"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: The Plaka is the old historical neighbourhood of which capital city??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Athina\"}, {\"role\": \"user\", \"content\": \"Question: Who was the last man to walk on the Moon?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Eugene\"}, {\"role\": \"user\", \"content\": \"Question: ‘Rosey Nosey’ is a seasonal ale brewed by which Lincolnshire brewer??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Bateman's\"}, {\"role\": \"user\", \"content\": \"Question: Who did Richard Nixon defeat in 1968 to become US President??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Hubert Horatio Humphrey, Jr.\"}, {\"role\": \"user\", \"content\": \"Question: To within a year either side, in which year was the congestion charge introduced in London??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"2003\"}, {\"role\": \"user\", \"content\": \"Question: Kim Carnes' nine weeks at No 1 with Bette Davis Eyes was interrupted for one week by which song??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "4a2203b677ff7a6d4bfebccbefdef3a43a9c0bef558c57163a10ef05ce9a7a84",
+                "prompt_hash": "7010a0cd63e48c864d4de5cd327249ec6e1a9a0a84f017c39a58978fc9b5a042",
+                "target_hash": "8411031d16e2a2a07632f5fcba347057f0c6e85bfe3f514cc5d9ddcb20f2e99e",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 38,
+                "doc": {
+                    "question": "Where in Canada is the Lion's Gate bridge?",
+                    "question_id": "tc_561",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Vancouver, Canada",
+                            "Vancouver (Canada)",
+                            "Corpus Christi Elementary School (Canada)",
+                            "UN/LOCODE:CAVAN",
+                            "Vancouver, British Columbia, Canada",
+                            "Vancouver, BC, Canada",
+                            "Vancouver, British-Columbia",
+                            "Vancouver, B.C., Canada",
+                            "Vancouver",
+                            "Vancouver, British Colombia",
+                            "Vancover, British Columbia",
+                            "Vansterdam",
+                            "Vancouver (BC)",
+                            "Hastings East (Vancouver)",
+                            "Vancouver British Columbia",
+                            "Vancouver Canada",
+                            "City of Vancouver",
+                            "Vancouver, BC",
+                            "Vancouver (B.C.)",
+                            "Vancouver City Centre, British Columbia",
+                            "Vancouver, B.C.",
+                            "South Vancouver, British Columbia",
+                            "Vancouverite",
+                            "Vancouver, British Columbia",
+                            "Vancouver Christian School",
+                            "Vancouvr",
+                            "Hong kouver",
+                            "Vancouverites",
+                            "Hongcouver",
+                            "Vancouver, bc",
+                            "Corpus Christi Elementary",
+                            "Hong couver",
+                            "Greater Vancouver Bridges",
+                            "Vancover",
+                            "Vanocuver",
+                            "Vancouver BC"
+                        ],
+                        "normalized_aliases": [
+                            "south vancouver british columbia",
+                            "vansterdam",
+                            "vancouvr",
+                            "vancouver bc",
+                            "vancover",
+                            "vancouver british colombia",
+                            "hong kouver",
+                            "vancouver",
+                            "vancouver bc canada",
+                            "vancouverites",
+                            "un locode cavan",
+                            "vancouver christian school",
+                            "vancouver b c canada",
+                            "vancouver city centre british columbia",
+                            "vanocuver",
+                            "vancouver british columbia",
+                            "corpus christi elementary",
+                            "vancouverite",
+                            "hongcouver",
+                            "hong couver",
+                            "hastings east vancouver",
+                            "vancouver canada",
+                            "vancover british columbia",
+                            "corpus christi elementary school canada",
+                            "city of vancouver",
+                            "greater vancouver bridges",
+                            "vancouver b c",
+                            "vancouver british columbia canada"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "vancouver",
+                        "type": "WikipediaEntity",
+                        "value": "Vancouver"
+                    }
+                },
+                "target": [
+                    "Vancouver, Canada",
+                    "Vancouver (Canada)",
+                    "Corpus Christi Elementary School (Canada)",
+                    "UN/LOCODE:CAVAN",
+                    "Vancouver, British Columbia, Canada",
+                    "Vancouver, BC, Canada",
+                    "Vancouver, British-Columbia",
+                    "Vancouver, B.C., Canada",
+                    "Vancouver",
+                    "Vancouver, British Colombia",
+                    "Vancover, British Columbia",
+                    "Vansterdam",
+                    "Vancouver (BC)",
+                    "Hastings East (Vancouver)",
+                    "Vancouver British Columbia",
+                    "Vancouver Canada",
+                    "City of Vancouver",
+                    "Vancouver, BC",
+                    "Vancouver (B.C.)",
+                    "Vancouver City Centre, British Columbia",
+                    "Vancouver, B.C.",
+                    "South Vancouver, British Columbia",
+                    "Vancouverite",
+                    "Vancouver, British Columbia",
+                    "Vancouver Christian School",
+                    "Vancouvr",
+                    "Hong kouver",
+                    "Vancouverites",
+                    "Hongcouver",
+                    "Vancouver, bc",
+                    "Corpus Christi Elementary",
+                    "Hong couver",
+                    "Greater Vancouver Bridges",
+                    "Vancover",
+                    "Vanocuver",
+                    "Vancouver BC"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: What iconic genus of fish (technical name Hippocampus) is considered the slowest swimming of all fish, whose dwarf species achieves no more than about 1.5metres per hour??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Hippocampus (fish)\"}, {\"role\": \"user\", \"content\": \"Question: Is the sea horse a mammal, fish or mollusk??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Fish proteins\"}, {\"role\": \"user\", \"content\": \"Question: How many pairs of strings are there on a mandoline??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"five\"}, {\"role\": \"user\", \"content\": \"Question: What was the codename given to the invasion of French North Africa in November 1942??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Torch Landings\"}, {\"role\": \"user\", \"content\": \"Question: Which Yorkshire town between Scarborough and Bridlington is at the eastern end of the Cleveland Way and the northern end of the Yorkshire Wolds Way??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Filey\"}, {\"role\": \"user\", \"content\": \"Question: Where in Canada is the Lion's Gate bridge??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "fe72995f1f1b80d2ea65d68fde38e3dba77865faa2462dba65125b2ccb4b8d8f",
+                "prompt_hash": "701dcbd5bd758a1cdf01f084b4e10744d7536932e492f1d7b5ca4b24564433cf",
+                "target_hash": "9514547bd77181e66a3ce966fcb73062c361e8bb144e4de0b0e912d528e4cd86",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 39,
+                "doc": {
+                    "question": "What was Walter Matthau's first movie?",
+                    "question_id": "tc_564",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "The Kentuckian"
+                        ],
+                        "normalized_aliases": [
+                            "kentuckian"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "kentuckian",
+                        "type": "WikipediaEntity",
+                        "value": "The Kentuckian"
+                    }
+                },
+                "target": [
+                    "The Kentuckian"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: \\\"What artist's New York studio was called \\\"\\\"The Factory\\\"\\\"?\\\"?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Andy Warhaul\"}, {\"role\": \"user\", \"content\": \"Question: Which tennis player beat Andre Agassi in the Men’s Wimbledon Singles Finals in three straight sets in 1999??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Sampras\"}, {\"role\": \"user\", \"content\": \"Question: Which letter is unique to the Icelandic alphabet??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Thorns (album)\"}, {\"role\": \"user\", \"content\": \"Question: On which part of the body would a barrette be worn??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Head\"}, {\"role\": \"user\", \"content\": \"Question: The US television medical drama ‘Nurse Jackie’ is set in which city??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"New Yourk State\"}, {\"role\": \"user\", \"content\": \"Question: What was Walter Matthau's first movie??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "03ce0bdedd322efc0e967456f1b3b9e626fabbef61ab8890fad8db868bbf04b0",
+                "prompt_hash": "d99f86ea4f9e2d8a26ed2c75ab92fed9f72c162e920e0945a030f327b7754243",
+                "target_hash": "4c9bc7ab5536d974d9b64450f4faf2f00eca8d0d1e17cc8a849721ffbef6b53b",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 40,
+                "doc": {
+                    "question": "Otis Barton was a pioneer in exploring where?",
+                    "question_id": "tc_585",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Underwater",
+                            "Under water",
+                            "Underwater life",
+                            "Undersea"
+                        ],
+                        "normalized_aliases": [
+                            "under water",
+                            "undersea",
+                            "underwater life",
+                            "underwater"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "underwater",
+                        "type": "WikipediaEntity",
+                        "value": "Underwater"
+                    }
+                },
+                "target": [
+                    "Underwater",
+                    "Under water",
+                    "Underwater life",
+                    "Undersea"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: Who was the founding father of the US state of Texas??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Steven F Austin\"}, {\"role\": \"user\", \"content\": \"Question: In entertainment, which Marx Brothers real name was Leonard??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Chico (disambiguation)\"}, {\"role\": \"user\", \"content\": \"Question: \\\"\\\"\\\"Tell Me Why\\\"\\\" is featured in which Beatles film?\\\"?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"A hard day's night\"}, {\"role\": \"user\", \"content\": \"Question: What is the gamekeeper's name in D H Lawrence's 1928 novel Lady Chatterley's Lover??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Mellors\"}, {\"role\": \"user\", \"content\": \"Question: Who is the founder of Facebook??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Priscilla Chan Zuckerberg\"}, {\"role\": \"user\", \"content\": \"Question: Otis Barton was a pioneer in exploring where??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "1e1e77db59bf79c1932509cec713ba6a4ff904079863398987fd375a54d5fbac",
+                "prompt_hash": "7c9ab44e78bd3ff962a1f786e27164c5fb62ef46bbf3abb7d0dcaf12b920a79e",
+                "target_hash": "4eedd5c0fe4b592824d7c844034aa3138a3767b169dd9f17b7e023b12cf59a42",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 41,
+                "doc": {
+                    "question": "Where in England was actor Nigel Hawthorne born?",
+                    "question_id": "tc_586",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Cofantre",
+                            "Coventry (city)",
+                            "Coventry, Warwickshire",
+                            "Coventry",
+                            "Coventry, UK",
+                            "Coventry, England",
+                            "City of Coventry",
+                            "COVENTRY",
+                            "County Borough of Coventry",
+                            "Coventry (borough)",
+                            "Coventry City council",
+                            "Coventry, United Kingdom",
+                            "Metropolitan Borough of Coventry"
+                        ],
+                        "normalized_aliases": [
+                            "coventry uk",
+                            "cofantre",
+                            "coventry united kingdom",
+                            "coventry borough",
+                            "coventry city",
+                            "coventry england",
+                            "metropolitan borough of coventry",
+                            "coventry city council",
+                            "coventry",
+                            "county borough of coventry",
+                            "coventry warwickshire",
+                            "city of coventry"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "coventry",
+                        "type": "WikipediaEntity",
+                        "value": "Coventry"
+                    }
+                },
+                "target": [
+                    "Cofantre",
+                    "Coventry (city)",
+                    "Coventry, Warwickshire",
+                    "Coventry",
+                    "Coventry, UK",
+                    "Coventry, England",
+                    "City of Coventry",
+                    "COVENTRY",
+                    "County Borough of Coventry",
+                    "Coventry (borough)",
+                    "Coventry City council",
+                    "Coventry, United Kingdom",
+                    "Metropolitan Borough of Coventry"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: In 1862, the Guinness company adopted the harp as its' advertising logo. From 1935 till 1982 what creature was adopted as the main Guinness advertising symbol, becoming as synonymous with Guinness as the harp??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Toucans\"}, {\"role\": \"user\", \"content\": \"Question: What is the largest of the three paired muscles in the buttocks??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Gluteus maximus muscles\"}, {\"role\": \"user\", \"content\": \"Question: Which London duo sang that you had more rabbit than Sainsburys?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Chas & Dave\"}, {\"role\": \"user\", \"content\": \"Question: What is the name of the mouthpiece on most woodwind instruments??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Reed (disambiguation)\"}, {\"role\": \"user\", \"content\": \"Question: Photographer Walter Iooss who also shoots swimsuit models among others is known for his contributions to which magazine??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Sports Illustrated magazine\"}, {\"role\": \"user\", \"content\": \"Question: Where in England was actor Nigel Hawthorne born??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "9fcc4b94b0f5dfc28bca7ebb1613fc80556ceb30efef579ab399c702dfa66536",
+                "prompt_hash": "386d493c6c05a491ad91f5ffd6fff7bd13920a9afd1c187128bdb6ee751fd5f8",
+                "target_hash": "e5d062ad272fc41ea0bf5c0fb54b90d1293c50f99d44413701809b03739841f5",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 42,
+                "doc": {
+                    "question": "What mythological beast has the head of a man, the body of a lion, and the tail and feet of a dragon?",
+                    "question_id": "tc_596",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "A manticore",
+                            "The Manticore"
+                        ],
+                        "normalized_aliases": [
+                            "manticore"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "manticore",
+                        "type": "WikipediaEntity",
+                        "value": "A manticore"
+                    }
+                },
+                "target": [
+                    "A manticore",
+                    "The Manticore"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: Which breed of terrier is the smallest in stature as recognised by The Kennel Club?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Chocolate Yorkshire Terrier\"}, {\"role\": \"user\", \"content\": \"Question: The controversially named nation Myanmar is also called controversially what??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Economic sanctions against Myanmar\"}, {\"role\": \"user\", \"content\": \"Question: In the kid's TV series Rainbow - what kind of animal was George meant to be??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"The Hippo\"}, {\"role\": \"user\", \"content\": \"Question: Which mythical hero had a horse called Xanthus??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Αχιλλέας\"}, {\"role\": \"user\", \"content\": \"Question: Which Belgian in 1969, was the first man to win all three major prizesin the Tour de France??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Edward Merckx\"}, {\"role\": \"user\", \"content\": \"Question: What mythological beast has the head of a man, the body of a lion, and the tail and feet of a dragon??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "3249349ecda72546ef19ef61b1b62d9d5ea8eb61391b7638d1d24cc487a7edb7",
+                "prompt_hash": "766b4d18fc75e915ae9f8ea172594028fc64cec939cc9134e01b9ba93346b204",
+                "target_hash": "0caeaabac76dbbacc3cb308217017d17e8c13f023df37263885b4a198815c503",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 43,
+                "doc": {
+                    "question": "In Greek mythology, who were Arges, Brontes and Steropes?",
+                    "question_id": "tc_604",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Cyclopes (disambiguation)",
+                            "Cyclopes"
+                        ],
+                        "normalized_aliases": [
+                            "cyclopes disambiguation",
+                            "cyclopes"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "cyclopes",
+                        "type": "WikipediaEntity",
+                        "value": "Cyclopes"
+                    }
+                },
+                "target": [
+                    "Cyclopes (disambiguation)",
+                    "Cyclopes"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: Assassinated by his nephew in 1975, of which country was Faisal the king??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Saudia Arabia\"}, {\"role\": \"user\", \"content\": \"Question: How many questions must be answered correct to win £1 million on 'Who Wants To Be A Millionaire'??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"twelve\"}, {\"role\": \"user\", \"content\": \"Question: What's the biggest species of animal??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Blue wale\"}, {\"role\": \"user\", \"content\": \"Question: Although it can come in colourless varieties what is the usual colour of the drink Absinthe??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Green (crater)\"}, {\"role\": \"user\", \"content\": \"Question: What is the highest prize awarded at the Cannes Film Festival??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Palm d'Or\"}, {\"role\": \"user\", \"content\": \"Question: In Greek mythology, who were Arges, Brontes and Steropes??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "8ad7841b136f4079239744634117b0469416a9851da5948d2204028459c1e4bb",
+                "prompt_hash": "a0a0352b41ccf7afdddec83290c758e71879f9b6d23960617cc1cdacfe80dcb0",
+                "target_hash": "9002a45cd5cd01a26ac221bd7121e90c3aaee81926e23eb8eaf8ad78bf46c34e",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 44,
+                "doc": {
+                    "question": "Which musician founded the Red Hot Peppers?",
+                    "question_id": "tc_626",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Ferdinand Joseph La Menthe",
+                            "Louise Monette",
+                            "Ferdinand Morton",
+                            "Ferdinand %22Jelly Roll%22 Morton",
+                            "F.P. Lamothe",
+                            "Ferdinand Lamothe",
+                            "Jellyroll Morton",
+                            "Ferdinand Joseph Morton",
+                            "Joseph Ferdinand Morton",
+                            "Ferdinand Joseph Lamothe",
+                            "Jelly-Roll Morton",
+                            "Jelly Roll Morton"
+                        ],
+                        "normalized_aliases": [
+                            "ferdinand morton",
+                            "jellyroll morton",
+                            "joseph ferdinand morton",
+                            "f p lamothe",
+                            "ferdinand lamothe",
+                            "ferdinand joseph la menthe",
+                            "ferdinand joseph morton",
+                            "ferdinand joseph lamothe",
+                            "jelly roll morton",
+                            "louise monette",
+                            "ferdinand 22jelly roll 22 morton"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "jelly roll morton",
+                        "type": "WikipediaEntity",
+                        "value": "Jelly Roll Morton"
+                    }
+                },
+                "target": [
+                    "Ferdinand Joseph La Menthe",
+                    "Louise Monette",
+                    "Ferdinand Morton",
+                    "Ferdinand %22Jelly Roll%22 Morton",
+                    "F.P. Lamothe",
+                    "Ferdinand Lamothe",
+                    "Jellyroll Morton",
+                    "Ferdinand Joseph Morton",
+                    "Joseph Ferdinand Morton",
+                    "Ferdinand Joseph Lamothe",
+                    "Jelly-Roll Morton",
+                    "Jelly Roll Morton"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: Comedian Charles Springall (1925-2006) was better known by which name??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"CHARLIE DRAKE\"}, {\"role\": \"user\", \"content\": \"Question: Who co-starred with John Wayne in El Dorado?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Robert Mitchum\"}, {\"role\": \"user\", \"content\": \"Question: Serigraphy is the art of printing onto which fabric?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Silken\"}, {\"role\": \"user\", \"content\": \"Question: Which World Championship inaugurated in 1963 has been dominated primarily by the Australian and New Zealand national teams??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"NetBall\"}, {\"role\": \"user\", \"content\": \"Question: Who was the first serving US President to visit Australia??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Rebekah Baines\"}, {\"role\": \"user\", \"content\": \"Question: Which musician founded the Red Hot Peppers??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "49e7687807a69ad12a340e13a5100ccffef4ff189b960dc32393364679e447d0",
+                "prompt_hash": "66fcb41362cffd38d82683ba4eda56c268f7ad030e5d46f6fc7a03727ff99f2f",
+                "target_hash": "376814a4ff59d6a963046207e2418af67bf24150a29f94704b035a7bae3999f4",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 45,
+                "doc": {
+                    "question": "Where did the Shinning Path terrorists operate?",
+                    "question_id": "tc_635",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Lower Peru",
+                            "Name of Peru",
+                            "Republic of Peru",
+                            "Etymology of Peru",
+                            "ISO 3166-1:PE",
+                            "Piruw",
+                            "Peruano",
+                            "República del Perú",
+                            "El Perú",
+                            "Republic of Perú",
+                            "Peruvian Republic",
+                            "Peru",
+                            "Peruvian",
+                            "Péru",
+                            "Piruw Ripuwlika",
+                            "El Peru",
+                            "Perú",
+                            "Perù",
+                            "Piruw Suyu",
+                            "Pérou",
+                            "Peruvia"
+                        ],
+                        "normalized_aliases": [
+                            "republic of perú",
+                            "piruw suyu",
+                            "iso 3166 1 pe",
+                            "peruvian republic",
+                            "perú",
+                            "piruw ripuwlika",
+                            "perù",
+                            "lower peru",
+                            "republic of peru",
+                            "el peru",
+                            "el perú",
+                            "pérou",
+                            "peruano",
+                            "name of peru",
+                            "peruvia",
+                            "piruw",
+                            "peru",
+                            "república del perú",
+                            "peruvian",
+                            "etymology of peru",
+                            "péru"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "peru",
+                        "type": "WikipediaEntity",
+                        "value": "Peru"
+                    }
+                },
+                "target": [
+                    "Lower Peru",
+                    "Name of Peru",
+                    "Republic of Peru",
+                    "Etymology of Peru",
+                    "ISO 3166-1:PE",
+                    "Piruw",
+                    "Peruano",
+                    "República del Perú",
+                    "El Perú",
+                    "Republic of Perú",
+                    "Peruvian Republic",
+                    "Peru",
+                    "Peruvian",
+                    "Péru",
+                    "Piruw Ripuwlika",
+                    "El Peru",
+                    "Perú",
+                    "Perù",
+                    "Piruw Suyu",
+                    "Pérou",
+                    "Peruvia"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: Which American folk singer wrote 'This Land is Your Land'??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Woody Guthry\"}, {\"role\": \"user\", \"content\": \"Question: ‘Say hello to my little friend’ is a quote from which film starring Al Pacino??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Scarface (disambiguation)\"}, {\"role\": \"user\", \"content\": \"Question: Who became King of Belgium on 9 August 1993??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Albert 2\"}, {\"role\": \"user\", \"content\": \"Question: In the chemical Periodic Table how many chemical elements are included in the group reffered to as the Halogens??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"five\"}, {\"role\": \"user\", \"content\": \"Question: Balliol College is part of which British University??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Oxford, england\"}, {\"role\": \"user\", \"content\": \"Question: Where did the Shinning Path terrorists operate??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "f8ad7c131945c05ba5d9ff3de35707612a3e87c8731e36f18bc94274ccff4950",
+                "prompt_hash": "ab3ba60959082b63a20c8bd37b3cdec710877cf0534419b91bde588d3f3fead2",
+                "target_hash": "ee3c3cd8d166a86754a37402cbd84a5ea348efef5c2fb67b98ad0e1d1bbe9fea",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 46,
+                "doc": {
+                    "question": "How old was Jimi Hendrix when he died?",
+                    "question_id": "tc_653",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "27",
+                            "twenty-seven"
+                        ],
+                        "normalized_aliases": [
+                            "27",
+                            "twenty seven"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "27",
+                        "type": "Numerical",
+                        "value": "27"
+                    }
+                },
+                "target": [
+                    "27",
+                    "twenty-seven"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: In the game of snooker, what is the inside edge of the table called, against which a ball can be played??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Cushions\"}, {\"role\": \"user\", \"content\": \"Question: What is the main currency unit of Vietnamn ??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Neighborhood (South Korea)\"}, {\"role\": \"user\", \"content\": \"Question: Who was the first gymnast to score a perfect 10 seven times in a row, at the 1976 Montreal Games??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Nadia Elena Comăneci\"}, {\"role\": \"user\", \"content\": \"Question: Which German composer's only opera was 'Fidelio'??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Ludwig van Baytoven\"}, {\"role\": \"user\", \"content\": \"Question: Which title is held by the autocratic nominal ruler of Luxembourg??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Velikij Knyaz\"}, {\"role\": \"user\", \"content\": \"Question: How old was Jimi Hendrix when he died??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "592fdcb6087af87e98e80df433e5c2735fbe51f41ecba056f4d344c83b05471a",
+                "prompt_hash": "8de15b2c2e4d2fce01d79f419971d7a0930be1874aeb516779a349037e442249",
+                "target_hash": "5c5a168f91ba4c6f229935aba226119d6ce0f74461704cacabe38a2cb4cf5933",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 47,
+                "doc": {
+                    "question": "Which Brit broke the land speed record in 1990 in Thrust 2?",
+                    "question_id": "tc_657",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "Richard Noble"
+                        ],
+                        "normalized_aliases": [
+                            "richard noble"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "richard noble",
+                        "type": "WikipediaEntity",
+                        "value": "Richard Noble"
+                    }
+                },
+                "target": [
+                    "Richard Noble"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: What was the name of the Dutch cargo fluyt that carried the Pilgrims from Plymouth England to Plymouth, Mass??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Ship Mayflower\"}, {\"role\": \"user\", \"content\": \"Question: Where is the Tynwald the legislative body??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Man Island\"}, {\"role\": \"user\", \"content\": \"Question: \\\"In which film does Jack Nicholson persistently write\\\"\\\"Allwork and no play makes Jack a dull boy\\\"\\\"?\\\"?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"The Shining Instrumentals\"}, {\"role\": \"user\", \"content\": \"Question: Which 2 surnames are linked to a ‘60s terrorist group that became the Red Army Faction??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Bader-meinhoff\"}, {\"role\": \"user\", \"content\": \"Question: St Nicholas Day (the Patron Saint of Children) is traditionally celebrated on the 6th of which month??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"December\"}, {\"role\": \"user\", \"content\": \"Question: Which Brit broke the land speed record in 1990 in Thrust 2??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "86aaeba1778eb1572d78df99cdb2f61a3f590fb57909b6b62df40d13fbbe1d71",
+                "prompt_hash": "7b15a190aade74f25bd158b7085f7f4bc4c5c3f3230b6df1e440e9a23452a1b7",
+                "target_hash": "abe332e1a83592e1353242f8eb200e038ca5379a74042d0b310ea3e39b43446f",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 48,
+                "doc": {
+                    "question": "In which state was Gene Vincent born?",
+                    "question_id": "tc_664",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "US-VA",
+                            "State of Virginia",
+                            "Virginia, USA",
+                            "Tenth State",
+                            "Religion in Virginia",
+                            "Virginia (USA state)",
+                            "Virginia (state)",
+                            "Commonwealth of VA",
+                            "Rest of Virginia",
+                            "Virginia",
+                            "Mother of Presidents",
+                            "Virginia (USA State)",
+                            "The Old Dominion",
+                            "VA (state)",
+                            "Commonwealth of Virginia",
+                            "Virginian Commonwealth",
+                            "The Mother of Presidents",
+                            "Virginia, United States",
+                            "Council of Virginia",
+                            "Sports in Virginia",
+                            "Viginia",
+                            "Virginia (U.S. state)",
+                            "10th State",
+                            "Virgina",
+                            "The Commonwealth of Virginia",
+                            "VA, USA",
+                            "Virginia (State)"
+                        ],
+                        "normalized_aliases": [
+                            "commonwealth of virginia",
+                            "sports in virginia",
+                            "va state",
+                            "rest of virginia",
+                            "va usa",
+                            "virginia usa state",
+                            "10th state",
+                            "virginian commonwealth",
+                            "us va",
+                            "tenth state",
+                            "viginia",
+                            "commonwealth of va",
+                            "mother of presidents",
+                            "virginia",
+                            "virginia united states",
+                            "council of virginia",
+                            "virginia usa",
+                            "virgina",
+                            "old dominion",
+                            "state of virginia",
+                            "religion in virginia",
+                            "virginia state",
+                            "virginia u s state"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "virginia",
+                        "type": "WikipediaEntity",
+                        "value": "Virginia"
+                    }
+                },
+                "target": [
+                    "US-VA",
+                    "State of Virginia",
+                    "Virginia, USA",
+                    "Tenth State",
+                    "Religion in Virginia",
+                    "Virginia (USA state)",
+                    "Virginia (state)",
+                    "Commonwealth of VA",
+                    "Rest of Virginia",
+                    "Virginia",
+                    "Mother of Presidents",
+                    "Virginia (USA State)",
+                    "The Old Dominion",
+                    "VA (state)",
+                    "Commonwealth of Virginia",
+                    "Virginian Commonwealth",
+                    "The Mother of Presidents",
+                    "Virginia, United States",
+                    "Council of Virginia",
+                    "Sports in Virginia",
+                    "Viginia",
+                    "Virginia (U.S. state)",
+                    "10th State",
+                    "Virgina",
+                    "The Commonwealth of Virginia",
+                    "VA, USA",
+                    "Virginia (State)"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: What is the mythical conjuring trick for which Lord Northbrook failed to find claim or demonstration on offering a £10,000 prize in 1875??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Indian Rope Trick\"}, {\"role\": \"user\", \"content\": \"Question: How many 'victories' did The Red Baron claim in aerial dogfights??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"80\"}, {\"role\": \"user\", \"content\": \"Question: In which novel by Charles Dickens do the characters Susan Nipper and Captain Cuttle appear??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"DOMBEY AND SON\"}, {\"role\": \"user\", \"content\": \"Question: Who were the intended targets of the ‘Cat and Mouse’ Act of 1913??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Suffrage Day\"}, {\"role\": \"user\", \"content\": \"Question: Which famous public school is situated n the village of Street in Somerset??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"MILLFIELD\"}, {\"role\": \"user\", \"content\": \"Question: In which state was Gene Vincent born??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "4bc60e3408b3a0d1b4966a6413cf4f2ca18b1187bc58046d0cc2b1f7a9cbeae5",
+                "prompt_hash": "11c67fc2e1c1fb549c3c496b13fc0f303963840a5dca1191d64dda9ccf836032",
+                "target_hash": "2963137202b54ea1cdbce4add6bc78deb8f37406e2924393eed718f58d0e5b83",
+                "exact_match": 0.0
+            },
+            {
+                "doc_id": 49,
+                "doc": {
+                    "question": "How was the European Recovery Program in the 1940s more commonly known?",
+                    "question_id": "tc_665",
+                    "question_source": "http://www.triviacountry.com/",
+                    "entity_pages": {
+                        "doc_source": [],
+                        "filename": [],
+                        "title": [],
+                        "wiki_context": []
+                    },
+                    "search_results": {
+                        "description": [],
+                        "filename": [],
+                        "rank": [],
+                        "title": [],
+                        "url": [],
+                        "search_context": []
+                    },
+                    "answer": {
+                        "aliases": [
+                            "European Recovery Programme",
+                            "The marshal plan",
+                            "Marshall Aid",
+                            "European Recovery Program",
+                            "Marshall Paln",
+                            "The Marshall Plan",
+                            "European recovery act",
+                            "Marshall aid",
+                            "Marshall Plan",
+                            "Marshal plan",
+                            "Organization for European Economic Recovery",
+                            "Ministère de la Reconstruction",
+                            "Marshall aid plan",
+                            "Economic Cooperation Act of 1948",
+                            "Marshall plan",
+                            "Operation Rathole"
+                        ],
+                        "normalized_aliases": [
+                            "marshall aid plan",
+                            "european recovery act",
+                            "economic cooperation act of 1948",
+                            "marshall aid",
+                            "marshal plan",
+                            "marshall paln",
+                            "european recovery programme",
+                            "european recovery program",
+                            "organization for european economic recovery",
+                            "ministère de la reconstruction",
+                            "operation rathole",
+                            "marshall plan"
+                        ],
+                        "matched_wiki_entity_name": "",
+                        "normalized_matched_wiki_entity_name": "",
+                        "normalized_value": "marshall plan",
+                        "type": "WikipediaEntity",
+                        "value": "Marshall Plan"
+                    }
+                },
+                "target": [
+                    "European Recovery Programme",
+                    "The marshal plan",
+                    "Marshall Aid",
+                    "European Recovery Program",
+                    "Marshall Paln",
+                    "The Marshall Plan",
+                    "European recovery act",
+                    "Marshall aid",
+                    "Marshall Plan",
+                    "Marshal plan",
+                    "Organization for European Economic Recovery",
+                    "Ministère de la Reconstruction",
+                    "Marshall aid plan",
+                    "Economic Cooperation Act of 1948",
+                    "Marshall plan",
+                    "Operation Rathole"
+                ],
+                "arguments": [
+                    [
+                        [
+                            "[{\"role\": \"user\", \"content\": \"Question: Which group had a 1967 hit with “Paper Sun”??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Traffic (conservation programme)\"}, {\"role\": \"user\", \"content\": \"Question: All Hallows’ Eve is celebrated on the last day of which month??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Ocotber\"}, {\"role\": \"user\", \"content\": \"Question: Vitreous enamel, used to decorate and protect pottery, metals, etc., is??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Optical glass\"}, {\"role\": \"user\", \"content\": \"Question: \\\"When bidding in Auction Bridge, what suit has the highest value below \\\"\\\"No trumps\\\"\\\"?\\\"?\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Online Spades\"}, {\"role\": \"user\", \"content\": \"Question: With which sport would you associate the commentator Sid Waddell??\\nAnswer:\"}, {\"role\": \"assistant\", \"content\": \"Jumpers (Darts)\"}, {\"role\": \"user\", \"content\": \"Question: How was the European Recovery Program in the 1940s more commonly known??\\nAnswer:\"}]"
+                        ],
+                        {
+                            "until": [
+                                "\n",
+                                ".",
+                                ","
+                            ],
+                            "do_sample": false,
+                            "temperature": 0.0
+                        }
+                    ]
+                ],
+                "resps": [
+                    [
+                        ""
+                    ]
+                ],
+                "filtered_resps": [
+                    ""
+                ],
+                "filter": "remove_whitespace",
+                "metrics": [
+                    "exact_match"
+                ],
+                "doc_hash": "587f641670d7db9d3ae0d3af6d99984b10056b27664e31de36c17424feafea7d",
+                "prompt_hash": "d6884f13aa9e00fef90a3f5f6c1cf8f8832ae9f291c0c3b51b4606391729cb29",
+                "target_hash": "cb698a80f73df20ef17bfa0c01e84e556373dd2a04aea50b765bafc083beb475",
+                "exact_match": 0.0
             }
         ]
     },
     "config": {
         "model": "local-chat-completions",
         "model_args": {
-            "model": "llama3:latest",
+            "model": "qwen3.5:9b",
             "base_url": "https://maryland-empirical-willa.ngrok-free.dev/v1/chat/completions",
             "num_concurrent": 1,
             "header": {
@@ -3391,7 +5423,7 @@
         "batch_sizes": [],
         "device": null,
         "use_cache": null,
-        "limit": 30,
+        "limit": 50,
         "bootstrap_iters": 100000,
         "gen_kwargs": null,
         "random_seed": 0,
@@ -3399,10 +5431,10 @@
         "torch_seed": 1234,
         "fewshot_seed": 1234
     },
-    "git_hash": "eb03a63",
-    "date": 1796155035.736976,
+    "git_hash": "d04a32c",
+    "date": 1797167319.6852078,
     "pretty_env_info": "N/A (torch not installed)",
-    "transformers_version": "5.20.2",
+    "transformers_version": "N/A",
     "lm_eval_version": "0.4.13",
     "upper_git_hash": null
 }
