@@ -2,6 +2,11 @@
 
 A Python project for evaluating Ollama language models hosted on a remote machine using `lm-eval`, aggregating the results, and generating visualizations and an evaluation report.
 
+## Report
+
+- [Report English](reports/report_eng.md)
+- [Report Serbian](reports/report_srb.md)
+
 ## What Was Done
 
 - Implemented an interactive CLI (`src/cli/terminal.py`, `src/main.py`) to fetch models installed on a remote Ollama instance via an ngrok tunnel (`src/evaluation/config.py`, `src/evaluation/models.py`), select a benchmark (`coqa`, `drop`, `triviaqa`), configure `num_fewshot` and `limit`, and run evaluations via `lm-eval` (`local-chat-completions`).
@@ -52,6 +57,9 @@ llm-evaluation/
 │           └── samples.json
 ├── notebooks/              
 ├── output/                   
+├── report/
+│   ├── report_eng.md
+│   └── report_srb.md
 ├── src/
 │   ├── cli/
 │   │   ├── __init__.py
